@@ -1,8 +1,32 @@
-# 两个小参数就足够检验七目标下界
+# 一个奇数参数就能检验两侧下界
 
 目标表与模型见[主线](../README.md)。令 $X=2^N$。先免费给出 $1$ 和前六个目标，问剩下的 $T$ 能否在奇数参数下用五门得到，或在偶数参数下用四门得到。即使原电路先产生 $T$，删去六个目标各自首次出现的一门，其余节点也能在这个更宽松的问题中复用。优化方向从头至尾都是求最少加减门数。
 
-## 哪些结论需要哪部分计算
+## 最新的单点归约
+
+| 问题 | 只需的有限排除 | 可推出的最优门数 | 归约 |
+|---|---|---|---|
+| 七目标 | [$N=1$，五门 51 类](../verification/seven-one.json) | 偶数 $N>128$ 为 11，奇数 $N>480$ 为 12 | [Seven.pivot_test](../lean/FsThreshold.lean) |
+| 四目标 | [$N=11$，五门 51 类](../verification/quartic-eleven.json) | 偶数 $N>288$ 为 8，奇数 $N>864$ 为 9 | [Quartic.pivot_test](../lean/FsThreshold.lean) |
+
+四目标的前三个值为 $2X-1,2X+15,2X+11$，余项为 $363-122X-20X^2-88X^3+32X^4$。给出前三项和 1 后做同样的五门排除。每个实例选一个奇数点，若大参数处能再省一门，提升后将得到该奇点被排除的五门以内方案。偶数侧假设能省一门时，允许一次跨奇偶的转移代价。两侧的构造另有独立上界。
+
+[七目标偶数补算](../verification/seven-even.json) 检查 $2,4,\ldots,192$ 全部 96 个参数，每个有 14 类。利用 $N\bmod 2H$ 代换，仅需 74 个剩余类任务，实际查询 880 行，覆盖 1,344 个参数与类的组合。按先后次序，$H=61$ 覆盖 1,318 项，$H=73$ 补足 26 项。这项补算没有作为单点归约的假设。
+
+~~~sh
+python -B -X utf8 topics/stability/residues/evidence.py
+python -B -X utf8 topics/stability/residues/run.py --out .local/seven1 --family 7 --start 1 --stop 1 --rings 61
+python -B -X utf8 topics/stability/residues/evidence.py seven-one --compare .local/seven1
+python -B -X utf8 topics/stability/residues/run.py --out .local/four11 --family 4 --start 11 --stop 11 --rings 61
+python -B -X utf8 topics/stability/residues/evidence.py quartic-eleven --compare .local/four11
+python -B -X utf8 topics/stability/residues/run.py --out .local/seven2 --family 7 --parity 0 --stop 192 --rings 61 73 --jobs 2
+python -B -X utf8 topics/stability/residues/evidence.py seven-even --compare .local/seven2
+python -B -X utf8 tools/replay.py FsReview
+~~~
+
+单独运行 [evidence.py](evidence.py) 只核对记录和覆盖关系。重跑 [run.py](run.py) 后再用 `--compare` 才核对了新的 C++ 计算。内核证明的另一条路线把递归归约为 [275 个任务](../lean/FsDualCases.lean)，[两个任务清单](../lean/FsBothJobs.lean)仍是显式条件。51 类的拓扑压缩和 275 项的反向递归来自不同枚举。不要把其中一个计数当作另一个的验收结果。
+
+## 较早的双点方法
 
 | 有限前提 | Lean 内部已经证明的推论 | 核对入口 |
 |---|---|---|
@@ -62,4 +86,4 @@ $$
 
 程序遍历内部乘子。两端口时，只有直接检查置换保持掩码多重集以后才给变量排序。每次求逆均乘回验证，零单独处理。若 $T$ 在环中为零，保守保留全部类。预过滤表会对每个插入值反查，阳性还要在排序表中精确匹配。结论以最后一行 `remaining` 为准，前面的部分查询延后到共享批次执行。若出现命中，只表示此模数未排除，不能据此断言存在整数电路。
 
-`--family 4`、`--family 6`、`--rings 73` 和扩大参数范围可用于其他实验。表中七目标结论只用默认目标表、`--rings 61` 和 `--stop 2`，没有把其他实验的全部参数算作已证。
+`--family 4`、`--family 6`、`--rings 73` 和扩大参数范围可用于其他实验。较早的双点方法只用默认目标表、`--rings 61` 和 `--stop 2`，没有把其他实验的全部参数算作已证。

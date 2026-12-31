@@ -1,0 +1,41 @@
+{
+  "roots": [
+    "BwSharp"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 4,
+  "declarations": 205,
+  "kinds": {
+    "theorem": 132,
+    "def": 60,
+    "rec": 3,
+    "ctor": 7,
+    "inductive": 3
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "closureSize": 2206,
+    "partial": [],
+    "projectRedirects": [
+      "SpacedBits.Carry.ctorIdx"
+    ],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [
+      "SpacedBits.Carry.ctorIdx._impl"
+    ],
+    "redirect": [
+      "SpacedBits.Carry.ctorIdx"
+    ],
+    "partialFlag": [
+      "SpacedBits.eval._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

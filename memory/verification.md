@@ -11,6 +11,8 @@
 
 ## 当前可复算材料
 
+- [改进的统一门槛](../topics/stability/verification/QfOnset.environment.json)、[单点检验归约](../topics/stability/verification/FsReview.environment.json)和[位级复用](../topics/stability/verification/BwSharp.environment.json)均从公开源码独立重建并由内核重放。有限条件必须单独验收，详见[复算说明](../topics/stability/residues/README.md)。
+- [硬件实测](../topics/stability/rtl/README.md) 逐实例给出加减门、映射查找表与路径级数。已验算功能，未证明该映射全局最优。
 - [四辅助分界](../topics/stability/lean/QfDichotomy.lean) 已由 50 个模块在公开副本从空构建并重放。重点看[实际逻辑依赖](../topics/stability/verification/QfDichotomy.environment.json)和完整定理类型。
 - [历史九个源码组](../topics/formal/README.md) 的合并入口均从公开源码重建并重放。这里的通过只表示提交的 Lean 命题通过内核，不把未完成的课题算成闭环。
 - [七目标有限域检查](../topics/stability/compute/README.md) 含 Python 驱动和两个 C++ 实现。构造和计算下界的责任分开记录。

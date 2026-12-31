@@ -2,9 +2,28 @@
 
 [审阅入口](QfReview.lean) · [专题页](../README.md) · [统一周期的中文证明](../papers/uniform-period.md) · [三阶分支的中文证明](../papers/order-three.md)
 
+## 当前建议复算的三个入口
+
+| 入口 | 重建模块 | 证据与逻辑范围 |
+|---|---:|---|
+| [QfOnset](QfOnset.lean) | 84 | [审计](../verification/QfOnset.environment.json) · [输入](../verification/QfOnset.sources.json) · 从任意实际电路推出最终周期和四辅助分界，给出新的统一门槛 |
+| [FsReview](FsReview.lean) | 124 | [审计](../verification/FsReview.environment.json) · [输入](../verification/FsReview.sources.json) · 含上一个入口及两族的单点条件定理 |
+| [BwSharp](BwSharp.lean) | 4 | [审计](../verification/BwSharp.environment.json) · [输入](../verification/BwSharp.sources.json) · 全精度位级复用和一门增量的精确例族 |
+
+~~~sh
+python -B -X utf8 tools/replay.py FsReview
+python -B -X utf8 tools/replay.py BwSharp
+~~~
+
+目标表高度上界为 $M$。在 `Breakpoint.Onset` 命名空间中，$k=0,1,2,3,4$ 时，源端充分门槛依次为 $2,5,14,54,222$ 乘以 $\lfloor\log_2((2^{k+1}+1)M)\rfloor$。源端必须严格超过门槛。见 [main_constants 与转移定理](QfOnset.lean) 和[中文手证](../papers/tighter-zh.md)。
+
+[FsThreshold](FsThreshold.lean) 中的两项 `pivot_test` 直接以各自的 `Seed` 为前提。[FsDualCases](FsDualCases.lean) 的 `coverage` 将递归化为有限的末端测试。[FsBothJobs](FsBothJobs.lean) 给出具体表及充分性。[FsReview](FsReview.lean) 的 `pivotSeven` 和 `pivotFour` 仍分别要求 `sevenJobs` 和 `fourJobs`。末端枚举的数值结论尚未成为无条件 Lean 证明。[有限测试](../residues/README.md)中 51 类是另一路压缩，不要照编号逐项替换。下方的较早入口保留原条件和当时的门槛。
+
+[BwCircuit](BwCircuit.lean) 的 `stable` 针对任意信号池，`stable_cost` 和 `at_most_one` 针对二输入网络。见[模型和证明](../papers/wires-zh.md)。审计中的 `SpacedBits.Carry.ctorIdx` 是 Lean 为归纳类型生成的构造器编号函数。所有定理的逻辑公理依赖均限于下方列明的三项。
+
 ## 四辅助分界的完整形式化证明
 
-[QfDichotomy](QfDichotomy.lean) 是当前主入口。它从 [Gap.Circuit](Circuit.lean) 上的最小门数出发，不依赖具体实例的枚举结果。[中文手证](../papers/projection-zh.md) 逐步说明对应关系。
+[QfDichotomy](QfDichotomy.lean) 是较早的主入口。它从 [Gap.Circuit](Circuit.lean) 上的最小门数出发，不依赖具体实例的枚举结果。[中文手证](../papers/projection-zh.md) 逐步说明对应关系。
 
 | 定理名 | 结论 |
 |---|---|

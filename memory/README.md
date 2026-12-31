@@ -22,7 +22,8 @@
 ## 复核新一轮工作
 
 - [所有目标表的最终周期](../topics/stability/papers/uniform-period.md) 与[四辅助分界](../topics/stability/papers/projection-zh.md) 都有独立 Lean 入口。前者允许的周期很长，后者在四辅助预算内压到至多 2。
-- [七目标的两个小参数](../topics/stability/residues/README.md) 给出构造和精确下界的分工。只验第一个有限前提便可用一般转移定理推出无限振荡。再验第二个，可通过另一条证明降低充分门槛。
+- [单点检验](../topics/stability/residues/README.md) 可分别从七目标的 $N=1$ 和四目标的 $N=11$ 推出两相的无限结论。两次有限检验互不依赖。现行 Lean 归约明确保留最后的排除条件。
+- [一般门槛](../topics/stability/papers/tighter-zh.md) 已从原来的系数 648 压低到 222。固定输入位宽时，[位级最优成本](../topics/stability/papers/wires-zh.md) 可以恒定。两种价格衡量不同资源。
 - [归档索引](../topics/formal/sources/README.md) 用模块名和源码摘要定位历史版本。读到旧入口的状态时优先看时间、依赖表及是否有独立内核复核。
 
 ## 继续研究的顺序

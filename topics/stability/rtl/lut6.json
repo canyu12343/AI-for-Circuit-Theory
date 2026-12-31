@@ -1,0 +1,118 @@
+{
+  "signed_input_bits": 8,
+  "cases": [
+    {
+      "module": "mcm4_n11",
+      "width": 57,
+      "add_sub": 9,
+      "arithmetic_depth": 8,
+      "checked_inputs": 256,
+      "outputs": {
+        "neg_h": 4095,
+        "j": 4111,
+        "k": 4107,
+        "t": 562193955041643
+      },
+      "yosys_sat": true,
+      "luts": 293,
+      "lut_depth": 13,
+      "mapped_inputs": 256
+    },
+    {
+      "module": "mcm4_n12",
+      "width": 62,
+      "add_sub": 8,
+      "arithmetic_depth": 8,
+      "checked_inputs": 256,
+      "outputs": {
+        "neg_h": 8191,
+        "j": 8207,
+        "k": 8203,
+        "t": 9001151604744555
+      },
+      "yosys_sat": true,
+      "luts": 384,
+      "lut_depth": 15,
+      "mapped_inputs": 256
+    },
+    {
+      "module": "mcm4_n12_general",
+      "width": 62,
+      "add_sub": 9,
+      "arithmetic_depth": 8,
+      "checked_inputs": 256,
+      "outputs": {
+        "neg_h": 8191,
+        "j": 8207,
+        "k": 8203,
+        "t": 9001151604744555
+      },
+      "yosys_sat": true,
+      "luts": 258,
+      "lut_depth": 11,
+      "mapped_inputs": 256
+    },
+    {
+      "module": "mcm7_n1",
+      "width": 67,
+      "add_sub": 12,
+      "arithmetic_depth": 9,
+      "checked_inputs": 256,
+      "outputs": {
+        "c1": 32769,
+        "c2": 536887297,
+        "c": 536887301,
+        "d1": 17,
+        "d2": 21,
+        "d": 4117,
+        "t": 285973025227178009
+      },
+      "yosys_sat": true,
+      "luts": 308,
+      "lut_depth": 10,
+      "mapped_inputs": 256
+    },
+    {
+      "module": "mcm7_n2",
+      "width": 125,
+      "add_sub": 11,
+      "arithmetic_depth": 8,
+      "checked_inputs": 256,
+      "outputs": {
+        "c1": 1073741825,
+        "c2": 288230376420147201,
+        "c": 288230376420147217,
+        "d1": 257,
+        "d2": 273,
+        "d": 16777489,
+        "t": 83071679123879126948941485609845025
+      },
+      "yosys_sat": true,
+      "luts": 239,
+      "lut_depth": 12,
+      "mapped_inputs": 256
+    },
+    {
+      "module": "mcm7_n2_general",
+      "width": 125,
+      "add_sub": 12,
+      "arithmetic_depth": 9,
+      "checked_inputs": 256,
+      "outputs": {
+        "c1": 1073741825,
+        "c2": 288230376420147201,
+        "c": 288230376420147217,
+        "d1": 257,
+        "d2": 273,
+        "d": 16777489,
+        "t": 83071679123879126948941485609845025
+      },
+      "yosys_sat": true,
+      "luts": 276,
+      "lut_depth": 9,
+      "mapped_inputs": 256
+    }
+  ],
+  "tool": "Yosys 0.72 (git sha1 fef57373c)",
+  "lut_arity": 6
+}

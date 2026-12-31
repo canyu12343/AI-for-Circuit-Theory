@@ -1,0 +1,57 @@
+{
+  "roots": [
+    "BitReviewAll"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 190,
+  "declarations": 7242,
+  "kinds": {
+    "def": 645,
+    "theorem": 6413,
+    "ctor": 68,
+    "inductive": 58,
+    "rec": 58
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "closureSize": 11179,
+    "partial": [],
+    "projectRedirects": [
+      "WordBits.Op.ctorIdx"
+    ],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [
+      "WordBits.Op.ctorIdx._impl"
+    ],
+    "redirect": [
+      "WordBits.Op.ctorIdx"
+    ],
+    "partialFlag": [
+      "LP.ord._unsafe_rec",
+      "LP.count._unsafe_rec",
+      "LP.lookup._unsafe_rec",
+      "LP.residues._unsafe_rec",
+      "LP.overlap._unsafe_rec",
+      "LP.charge._unsafe_rec",
+      "WordBits.long._unsafe_rec",
+      "WordBits.short._unsafe_rec",
+      "WordBits.targets._unsafe_rec",
+      "WordBits.ByCase.descend._unsafe_rec",
+      "WordBits.ByCase.bank._unsafe_rec",
+      "WordBits.Lowpass.strip._unsafe_rec",
+      "WordBits.Lowpass.chain._unsafe_rec",
+      "LP.keep._unsafe_rec",
+      "WordBits.Frontier.blocks._unsafe_rec",
+      "WordBits.Two.charge._unsafe_rec",
+      "LP.Wide.rawCheck._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

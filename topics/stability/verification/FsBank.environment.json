@@ -1,0 +1,63 @@
+{
+  "roots": [
+    "FsBank"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 92,
+  "declarations": 3313,
+  "kinds": {
+    "theorem": 2538,
+    "def": 599,
+    "rec": 47,
+    "inductive": 47,
+    "ctor": 82
+  },
+  "graph": {
+    "axioms": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "closureSize": 8234,
+    "partial": [],
+    "projectRedirects": [],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [],
+    "redirect": [],
+    "partialFlag": [
+      "Breakpoint.pref._unsafe_rec",
+      "Breakpoint.size._unsafe_rec",
+      "Breakpoint.ext._unsafe_rec",
+      "Breakpoint.minor._unsafe_rec",
+      "Breakpoint.dot._unsafe_rec",
+      "RootThree.Poly.test._unsafe_rec",
+      "Breakpoint.lc._unsafe_rec",
+      "Breakpoint.Project.uniq._unsafe_rec",
+      "RootThree.Cyclic.bound._unsafe_rec",
+      "Breakpoint.Tight.weight._unsafe_rec",
+      "Breakpoint.Tight.cube._unsafe_rec",
+      "Breakpoint.Tight.cross._unsafe_rec",
+      "Breakpoint.Tight.negatives._unsafe_rec",
+      "FiniteShift.Volume.norm._unsafe_rec",
+      "FiniteShift.Volume.sq._unsafe_rec",
+      "FiniteShift.Volume.product._unsafe_rec",
+      "FiniteShift.Tiny.cap._unsafe_rec",
+      "FiniteShift.Tiny.fan._unsafe_rec",
+      "FiniteShift.Tiny.pairs._unsafe_rec",
+      "FiniteShift.Tiny.corr._unsafe_rec",
+      "FiniteShift.scalar._unsafe_rec",
+      "FiniteShift.Order122.totalAt._unsafe_rec",
+      "FiniteShift.Order122.Visit._unsafe_rec",
+      "FiniteShift.Order122.decideVisit._unsafe_rec",
+      "FiniteShift.Seven.val._unsafe_rec",
+      "FiniteShift.Order122.decideBack._unsafe_rec",
+      "FiniteShift.Order122.Back._unsafe_rec",
+      "FiniteShift.Visit._unsafe_rec",
+      "FiniteShift.decideVisit._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

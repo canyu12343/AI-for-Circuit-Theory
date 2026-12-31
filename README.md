@@ -2,7 +2,7 @@
 
 这里研究如何用更少的加法器，让同一输入同时乘上多个固定常数。核心问题是，当综合工具限制移位或中间数的位宽时，怎样知道它还保留了真正的最优解？
 
-**最新证明** · [四辅助分界中文稿](topics/stability/papers/projection-zh.md) · [完整 Lean 定理](topics/stability/lean/QfDichotomy.lean) · [七目标的两个小参数检验](topics/stability/residues/README.md) · [历史源码提取](topics/formal/sources/README.md)
+**新结果** · [四辅助门的精确分界](topics/stability/papers/projection-zh.md) · [充分门槛的改进](topics/stability/papers/tighter-zh.md) · [单点检验](topics/stability/residues/README.md) · [位级复用定理](topics/stability/papers/wires-zh.md) · [电路和实测结果](topics/stability/rtl/README.md)
 
 **中文入口** · [论文目录](memory/papers.md) · [当前 Lean 证明](topics/stability/lean/README.md) · [历史 Lean 工程](topics/formal/README.md) · [当前研究](topics/stability/README.md) · [项目记忆](memory/README.md) · [证据标记与复算](memory/verification.md) · [下一步](memory/open.md)
 

@@ -1,0 +1,37 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "BwSharp"
+  ],
+  "fresh": true,
+  "modules": {
+    "BwWord": {
+      "sha256": "f0e2f183e572722c2149498f340c0b4c8902c549f5553cccc9c3ba10d181b695",
+      "deps": [
+        "Std"
+      ],
+      "key": "c66f021fcb3d7619eac2b3600439611283511b8615341a29d93badea3200e72c"
+    },
+    "BwWire": {
+      "sha256": "ad029de170c4b2d6b3e2f552b44eb96e4efcde116a4319f770ea35e26cb5b491",
+      "deps": [
+        "BwWord"
+      ],
+      "key": "0cfcc58d497f3731c53c2f2ea5b9322c2155e63478cfcfc28cfbe9939cfed51c"
+    },
+    "BwCircuit": {
+      "sha256": "fc7cd63f5cfff130b7b99fe509a57e31fa3da217f61f151a6d4cde449cba22d2",
+      "deps": [
+        "BwWire"
+      ],
+      "key": "0f71039a85521d88b90e2718df3bb89f9f51b77a3dde3c68d6538cc96e6c132e"
+    },
+    "BwSharp": {
+      "sha256": "e5d9c2974151cffc7c2ea4c881bb42113dfb7f96c5eb36f12daebd97bf244baa",
+      "deps": [
+        "BwCircuit"
+      ],
+      "key": "8327b36593d0050d0035b341e58eb6888e1ad13d6e41fb7a94f312a941f4fef1"
+    }
+  }
+}

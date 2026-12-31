@@ -66,3 +66,13 @@ python -B -X utf8 tools/replay.py --src topics/formal/shannon BundleShannon
 | BundleScm | [输入](verification/BundleScm.sources.json) | [结果](verification/BundleScm.environment.json) |
 | BundleFanin | [输入](verification/BundleFanin.sources.json) | [结果](verification/BundleFanin.environment.json) |
 | BundleFixed | [输入](verification/BundleFixed.sources.json) | [结果](verification/BundleFixed.environment.json) |
+
+## 位成本专题
+
+[BitReviewAll](bitcost/BitReviewAll.lean) 有 190 个导入模块，公开副本从空目录重建后通过内核重放。审计收录 Lean 归类的 6,413 项定理声明，包含生成的辅助声明。[源码哈希](verification/BitReviewAll.sources.json) · [依赖审计](verification/BitReviewAll.environment.json) · [按模块统计](verification/BitReviewAll.counts.json)
+
+~~~sh
+python -B -X utf8 tools/replay.py --src topics/formal/bitcost BitReviewAll
+~~~
+
+逻辑依赖中列出的 `WordBits.Op.ctorIdx` 是归纳类型的构造器编号函数，由 Lean 生成。公理集仅含 `propext`、`Classical.choice`、`Quot.sound`。本专题与[全精度乘积的输出位复用](../stability/papers/wires-zh.md)分别验证，不应混用成本定义。

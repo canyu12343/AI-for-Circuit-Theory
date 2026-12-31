@@ -6,6 +6,8 @@
 
 ## [稳定性与数字间距](../topics/stability/README.md)
 
+新增中文证明可直接在网页中核对。[四辅助分界](../topics/stability/papers/projection-zh.md)讨论最优值，[一般门槛](../topics/stability/papers/tighter-zh.md)给出较小的充分界，[单点归约](../topics/stability/residues/README.md)列明有限前提，[位级复用](../topics/stability/papers/wires-zh.md)和[六组电路](../topics/stability/rtl/README.md)说明不同成本下的差异。
+
 | 研究问题 | 页数 | 审阅提示 |
 |---|---:|---|
 | [数字间距的精确界](../topics/stability/papers/Sharp-Radix.pdf) | 12 | 无辅助门的起点 |
