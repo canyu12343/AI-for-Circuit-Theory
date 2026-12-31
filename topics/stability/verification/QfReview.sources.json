@@ -1,0 +1,344 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "QfReview"
+  ],
+  "fresh": true,
+  "modules": {
+    "QfCarry": {
+      "sha256": "c853cce6aad352e099f2e7e35eda05a4cb0ec9d90f2c40f9deeb7c9997d934ba",
+      "deps": [
+        "Std"
+      ],
+      "key": "cde5006fabde1434626094a6fc92d3301d858d7c29efa83c6676a8caaadc696f"
+    },
+    "QfMinor": {
+      "sha256": "922229fdecbe874cb2f5efaf3dd487d1658ad9d0d3b4879cd6f54c315836cc29",
+      "deps": [
+        "Std"
+      ],
+      "key": "8512b5a3063d81d100973e295eae57bb9a6b321f11e486b027a5aaba75ad8181"
+    },
+    "QfPrivate": {
+      "sha256": "bbe80f3de9366d3d9a2576dc9b35c74fa8f76f6ad9ce9863fd930f5b4467f0a4",
+      "deps": [
+        "QfMinor"
+      ],
+      "key": "1aaad382cb709e5096cfae1df3a3bdb2cf853e93f42abf4523a724874e147c57"
+    },
+    "RootArithmetic": {
+      "sha256": "443b838f37356781e824c3bdbff1f3e89f7d5a943de1decbbd463743db1e0f71",
+      "deps": [
+        "Init"
+      ],
+      "key": "450a8c86ad789e9a943b85497d4281688cc629c1c66f87372f79d98b2477a096"
+    },
+    "RootForms": {
+      "sha256": "2039a44ce947ea00c5832a6cb1d94ed82482116245dc2c00cdb2bbd12bd98309",
+      "deps": [
+        "RootArithmetic"
+      ],
+      "key": "69454a70ada8a25b21edfdb86063fe3cd05787a515a92f33b7660db6b0af384e"
+    },
+    "QfSlots": {
+      "sha256": "47471916c197c0d0d0dde73321046a015cec84d81f59056fa66888c0e3b6689b",
+      "deps": [
+        "QfCarry",
+        "QfPrivate",
+        "RootForms"
+      ],
+      "key": "4af11bc61887966f7543d9dae8e65dbfd70bd69e966b0a1c0b36e7a4d6304549"
+    },
+    "QfExpand": {
+      "sha256": "58f2132f0e6841ef40c00e3a9e26a78914ac90bd37674e76ec94e3ee6f0b413c",
+      "deps": [
+        "QfSlots"
+      ],
+      "key": "61fde44732a5838e3bd650ea0a4efae3f5c95d362fde6701eede63fbe837be21"
+    },
+    "Valuations": {
+      "sha256": "d1be99653051105bdc3daf85ffa7e1502acfd821d04798e6a41d44e6b80e5a11",
+      "deps": [
+        "Std"
+      ],
+      "key": "685c2367e7027490d8961142d28d944b6891cbc4210521cbc4b02cc5301788f5"
+    },
+    "Factor": {
+      "sha256": "e9d4552607bc28a567575d3f0e9f6bb4f852ce18f6f41ae5880f3b05f92ebeee",
+      "deps": [
+        "Valuations"
+      ],
+      "key": "3685a59a0b0abd6bc9fb3e588c107ed56a0c8df515c2a49c415fce41b24c05f4"
+    },
+    "AdditiveCover": {
+      "sha256": "325963fb9c0e7125a6eb384ad6a6a883ff4cb577f5d8b177cb46a06c315a5491",
+      "deps": [
+        "Factor"
+      ],
+      "key": "ba3317084ba978e442e195998dc28dbbf4daf5900571214d0a4726c0f1a0361e"
+    },
+    "Mixed": {
+      "sha256": "6ba3d326de552d323c8dc720b5fb86d1702f8da5e68e17ab856a6c7e3696fd4d",
+      "deps": [
+        "AdditiveCover"
+      ],
+      "key": "4f9306c4cdac29ca748d2567f66e45dc1f7b99aa537e8ddcf7f1424edc0e43a3"
+    },
+    "LinearGap": {
+      "sha256": "7f6b67d20279af7f6f13dbb45b1cc8c0a4a3336208d4ffe16066a63a6232f3ac",
+      "deps": [
+        "Mixed"
+      ],
+      "key": "7ce61674e744fb680e69469b7572d4ee12553bd5c57fceee0b35f1f7b175eabd"
+    },
+    "Circuit": {
+      "sha256": "10362d6cf1933d33fc2c30d860858ea3299135b3cd11e557b6c759ef5b217108",
+      "deps": [
+        "LinearGap"
+      ],
+      "key": "706e426b71b76230e6c9380c41c068ddf6c95aafd679380148dd691d1dfc7f4b"
+    },
+    "McFree": {
+      "sha256": "0f097ae579755814c7ca6de9e9a95062983311337ea2bbb0aaee38d7b5ee56c9",
+      "deps": [
+        "Circuit"
+      ],
+      "key": "95d98aa8dda4d1c9788e5679f14874023978b04bbe62435f7f2f703d825059fa"
+    },
+    "QfLift": {
+      "sha256": "d22b5b5a9c806352f8259d28fe4c4d17b6cdcce10760e8d43af6c3aa8acc8d55",
+      "deps": [
+        "QfExpand",
+        "McFree"
+      ],
+      "key": "c776cf56dced9b4040cb8a8e0366c283569de8f9230a474e9075e0be563b89d2"
+    },
+    "DyadicClasses": {
+      "sha256": "07a8335b07bbb0f0598a0dd10375c5508677137326c23c97ff9e96dfc7a762ec",
+      "deps": [
+        "RootArithmetic",
+        "McFree"
+      ],
+      "key": "40a723c1f40a35ff6f816858f458780f9344b70a7675c5d49600e9854b7133a9"
+    },
+    "DyadicGate": {
+      "sha256": "cd6ba2957982340baa5511dbbdd61f7a8509eb553ada63a3432003f301369bfd",
+      "deps": [
+        "DyadicClasses"
+      ],
+      "key": "6846c72325f230ccde66f6ed3077b3b75b07265732780ba1e03c74526e20a50f"
+    },
+    "DyadicRun": {
+      "sha256": "1b75c2c53c81baba5c044e661ec7dd376febe0ed77509339eedc01ca35ad5631",
+      "deps": [
+        "DyadicGate"
+      ],
+      "key": "7f636a8b3f1d24e2c9542577e7f1459ad74f07f3dd7938108d638cc77e8593ae"
+    },
+    "QfPeriod": {
+      "sha256": "03af2399b30cc77ff04e0adc820245db70b266e3c3c6d144e9901297faf300d3",
+      "deps": [
+        "QfLift",
+        "DyadicRun"
+      ],
+      "key": "8b765630f231eeb7ee294c06e2cfe0f858b098066d86c717c20a0e93519c3f92"
+    },
+    "QfSupport": {
+      "sha256": "d7b3341d59149776c198c3c99cdbaff098a48adfd6f6f815afab817deaad4bca",
+      "deps": [
+        "Std"
+      ],
+      "key": "969c0a2087b929097608d4b0bd466414bc001be830b887bd61cf52c7d8798971"
+    },
+    "QfSupRotation": {
+      "sha256": "a05ef87d02b327b8c3affe4df38af425bc4a9df0d44245ec6b9de0a4e9628ac4",
+      "deps": [
+        "Std"
+      ],
+      "key": "99dd893e8a4fdce5b513f182d08c9cfadcb2353a6fa0193fd024fd54840907f8"
+    },
+    "RootCycle": {
+      "sha256": "036902f1e52a13c78a62272be1b14ccd51abcb38dd2a26b90cccb90e40b96332",
+      "deps": [
+        "RootForms"
+      ],
+      "key": "d9a88a223ef64ee75393743cb80f8917b3022f283fa1280aeec15a10d8afee65"
+    },
+    "RootFour": {
+      "sha256": "050fb7556c95188b82eb93f9689e3bf684c90ff4f75b6cc43c75f338d41c4a1f",
+      "deps": [
+        "RootCycle"
+      ],
+      "key": "e270bb9719bd660111bc495e50895352f288c34c05ad3b3c804dc18eff27886a"
+    },
+    "RootPowers": {
+      "sha256": "63cb16460be2af9724f29cd5dbd506f06b29ff1a63425ee6f31b5efdfcd47b6b",
+      "deps": [
+        "RootFour"
+      ],
+      "key": "f371c1bafb02ad76c6d7f970c72626fb038472e935de71947d2320a63b829215"
+    },
+    "RootMoment": {
+      "sha256": "72d85724d6075af6531687b8ab78c7edd95bcb16268a7c5f25b2292941bcc16e",
+      "deps": [
+        "RootPowers"
+      ],
+      "key": "d0a50f50f274339ca8344163e75e4762d5e85674702e984175249fbd40d7f8e4"
+    },
+    "RootConclusion": {
+      "sha256": "3852add9f9550c9aff2874e1ee5ef4fe6caa95692a13f83c25748dcc5bbfd47f",
+      "deps": [
+        "RootMoment"
+      ],
+      "key": "2c468ade52527564a7aff86bed8df3a13a085c35c0e6d1c9a835fa90283866db"
+    },
+    "RootThree": {
+      "sha256": "af6b1de8175e6824328c60dba1804bd9b0910806b58ddc061bee0bf119176af5",
+      "deps": [
+        "RootConclusion"
+      ],
+      "key": "315d74bdd6a79a2273f84032e6bf8d2690c2cd7c979714d65de11c042706d78c"
+    },
+    "CyclicPolynomial": {
+      "sha256": "e4f34a62d9665d759b27c6e338aebfc7d6ac718f9355b8492848b37d46ab65e9",
+      "deps": [
+        "RootThree"
+      ],
+      "key": "36677336d0e96ca4ba8e703f9b4eede006119acd7906e92f076248f18612c056"
+    },
+    "CyclicFaithful": {
+      "sha256": "a3c817296654f8214a06913bfb4c311b318033c4894ae31ad2510fa517292481",
+      "deps": [
+        "CyclicPolynomial"
+      ],
+      "key": "7b28d6f9947fda4a5d42f08a86f4d3317709ef5545817180d4f1b2cea9910b7d"
+    },
+    "CyclicGrades": {
+      "sha256": "231982c35e49c12cd598a31474c3e2453db2f5c2e9f1a9d3b52d0b9cdd2f5c59",
+      "deps": [
+        "CyclicFaithful"
+      ],
+      "key": "acc0dafb0cfce0ca527c4135b82c7af55e05d58e8246d9eb82eae84d227eca93"
+    },
+    "CyclicExit": {
+      "sha256": "7a077b9d8788517a05ab9c9967c61ae2601b5469bc6456e444ebfb46e5860f9d",
+      "deps": [
+        "CyclicGrades"
+      ],
+      "key": "4872e39dc13ac681ba529deb62d3327b2f6183421467719d596833ccd72e0921"
+    },
+    "CyclicRigidity": {
+      "sha256": "a0e7135edda64da43f60c4d42f49510bc63f12821e6136f0e644aef0161c653d",
+      "deps": [
+        "CyclicExit"
+      ],
+      "key": "55f6ccba755da952a21901cf8c993af42713c7cf50ccbd33f44ce5cce2d520c0"
+    },
+    "DyadicEquivalence": {
+      "sha256": "9378348c9de4127da010b87b0d5f611f42753d3568608ec0ff11e223840725fe",
+      "deps": [
+        "DyadicRun"
+      ],
+      "key": "6c7ede3b08a378a3941b8db457f52f0051ecdc294af208fe9dfe8945bba0b614"
+    },
+    "DyadicExamples": {
+      "sha256": "198dcf7ba019ba62e4eaf0e0d2a80ea3a0e66183cb6dc6b6cb9db613b339e2ae",
+      "deps": [
+        "DyadicEquivalence"
+      ],
+      "key": "dbcb729b9b00d1df9c5fa67fc2967f9577e2ab4de0130d7b1f172356172ae4c8"
+    },
+    "McParity": {
+      "sha256": "28cb9b30890f3e8c45fac1d5143fb9f2b48753e3a7aa0aae292d166a70912835",
+      "deps": [
+        "McFree"
+      ],
+      "key": "0d6d96daeeb5d5cc11742f7bfd224c9f15f2c70599cf1f2665aaa3436f48aa52"
+    },
+    "McOrder": {
+      "sha256": "90bf29f5858acf16e2d7a6821ef5ebc610ce946c27a0b7282b07a9059866d02f",
+      "deps": [
+        "McParity"
+      ],
+      "key": "f54b65f00d7f93e687a10e794c7a8cbd248edfb8fcd4c08bb114bc695ce62a5e"
+    },
+    "McGraphs": {
+      "sha256": "6aa13f3cfb05d6a113f19f727534c450c5751128ab2d0abeb2844d7fcbbdde45",
+      "deps": [
+        "McOrder"
+      ],
+      "key": "6d102bc2a94e2db03e236cc44a3176dd7a6b516ee6e933567df11e78e15e446b"
+    },
+    "McExact": {
+      "sha256": "526695317ec509f86a46420399193cfc4cc64901eb47fb37cc422d40248cc930",
+      "deps": [
+        "McGraphs"
+      ],
+      "key": "d19ebf8d2c17f3a24809ecf1ddbd7fe4e792174fc9661e9bcac0308a1c37badc"
+    },
+    "QfMilestone": {
+      "sha256": "ab7b287789f439be925839dcde84c181372170e6226195a176ee180e3a7ab3e5",
+      "deps": [
+        "QfPeriod",
+        "QfSupport",
+        "QfSupRotation",
+        "CyclicRigidity",
+        "DyadicExamples",
+        "DyadicEquivalence",
+        "McExact"
+      ],
+      "key": "d66fff0ce692dc7a5162615acee365a5e84b779f3a454189ce80579db9b1a802"
+    },
+    "RatThirdChart": {
+      "sha256": "f9844664f2f4937503ffed2c09d6999948e65cec364504b6c46251655d8bf720",
+      "deps": [
+        "RootThree"
+      ],
+      "key": "5d24115f133e68fbae0479742554dff4cb9446596ece13942aca4585e8cf1567"
+    },
+    "RatThirdPairs": {
+      "sha256": "a77e1461aecf72ba93c40d3c2943a6b7d17f61a12b2524f1f40c6687b3926f8e",
+      "deps": [
+        "RatThirdChart"
+      ],
+      "key": "b1a679bcd4a9de82297bd388545a43b4963441729614af8554f737667fe3fcc4"
+    },
+    "RatThirdMatrix": {
+      "sha256": "b0baccc2dda211ccf0e8283f02a8e90402a620ab1c700e201f7f4c2bb0829bff",
+      "deps": [
+        "RatThirdPairs"
+      ],
+      "key": "b69472e32039e7063862539975b99360c5e6244875b87e59fde08ab44e273a5d"
+    },
+    "RatThirdReject": {
+      "sha256": "5d6d99d07c96e6eea85321583b3572c81e697fd76256265899a7d691efab2525",
+      "deps": [
+        "RatThirdMatrix"
+      ],
+      "key": "8361c902cbc6579cb27e4079cc3f75aa41bf01e0569a10c671b091694267986c"
+    },
+    "RatThirdFinal": {
+      "sha256": "38365ed5a1fc5669ea28b0feb397350725a74a83a8d0da52809de42cdb947030",
+      "deps": [
+        "RatThirdReject"
+      ],
+      "key": "61ee5cd2906376118a3d38217dfbd480bfda927176cdd7e0d11c2631269af33f"
+    },
+    "RatThirdExit": {
+      "sha256": "10584d3e22a99727fa5ffc11ede22ac0cca4c66bd8f23c7e9b5c19390c3ace28",
+      "deps": [
+        "RatThirdFinal",
+        "CyclicRigidity"
+      ],
+      "key": "4cdeb42393f4d0007f887b2914c286893716dc48e48e659760e497ed38dbc819"
+    },
+    "QfReview": {
+      "sha256": "4fcc0c4c0be61822c24561ff80aba8239dad093fe087bb2bf49d31759487ec46",
+      "deps": [
+        "QfMilestone",
+        "RatThirdExit"
+      ],
+      "key": "701c863321d7c2d9291cb5e830523c8676f9389cf7863ff012f50bb429171635"
+    }
+  }
+}
