@@ -15,6 +15,18 @@
 | 七个目标的上界 | [McExact](McExact.lean) 中的 `ParitySeven.witness` | 对 $N\ge 2$ 有实际构造 |
 | 七个目标的精确值 | 同页 `lower`、`exactCost` 和 `alternating` | **有条件**，显式要求 `NoShorter`。它排除从免费目标库出发、移位无界的更短程序。外部有限域排除和数学归约见[复算目录](../compute/README.md) |
 
+## 七目标下界的有限版本
+
+[FsSharp.seven_finite](FsSharp.lean) 将同一七目标的代价结论归约到三个显式的有限前提。此处用统一阈值 $N>26880$，分开时偶数只需 $N>2304$。原始数学稿的较低门槛使用了额外论证。
+
+- 偶指数排除 `Search 53 0 4`。
+- 奇指数同时排除 `Search 43 1 5` 和 `Search 53 1 5`。
+- [Search 的定义](FsFinite.lean) 只在有限步内选有限下标、正负号和循环移位。允许重复父输入、零中间值和末端自由移位。
+- [FsResidue](FsResidue.lean) 把二进有理数按剩余类处理。[FsProject](FsProject.lean) 和 [FsReduction](FsReduction.lean) 负责投影。[FsSeven](FsSeven.lean) 指定本例的目标表。
+- 三个否定命题仍为外部输入。C++ 穷举采用了拓扑压缩。压缩器和 Lean 中直接递归之间的等价性仍须按数学证明审阅。
+
+复算入口为 `python -B -X utf8 tools/replay.py FsSharp`。[源码清单](../verification/FsSharp.sources.json) · [审计摘要](../verification/FsSharp.environment.json)
+
 统一周期界和“周期最多为 2”是强弱不同的结论。检查此入口不会自动验证四辅助分界整篇论证。多个模块包含定义、通用底层定理或编译器生成的声明，文件数和声明数不能当成研究成果件数。
 
 ## 从零复算

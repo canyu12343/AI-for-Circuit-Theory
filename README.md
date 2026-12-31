@@ -2,7 +2,7 @@
 
 这里研究如何用更少的加法器，让同一输入同时乘上多个固定常数。核心问题是，当综合工具限制移位或中间数的位宽时，怎样知道它还保留了真正的最优解？
 
-**中文入口** · [论文目录](memory/papers.md) · [Lean 证明与复算命令](topics/stability/lean/README.md) · [当前研究](topics/stability/README.md) · [项目记忆](memory/README.md) · [证据标记与复算](memory/verification.md) · [下一步](memory/open.md)
+**中文入口** · [论文目录](memory/papers.md) · [当前 Lean 证明](topics/stability/lean/README.md) · [历史 Lean 工程](topics/formal/README.md) · [当前研究](topics/stability/README.md) · [项目记忆](memory/README.md) · [证据标记与复算](memory/verification.md) · [下一步](memory/open.md)
 
 | 从哪个问题读起 | 主要内容 | 阅读建议 |
 |---|---|---|

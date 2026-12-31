@@ -1,0 +1,65 @@
+{
+  "roots": [
+    "BundleShannon"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 79,
+  "declarations": 3559,
+  "kinds": {
+    "theorem": 2541,
+    "def": 780,
+    "ctor": 110,
+    "inductive": 64,
+    "rec": 64
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "closureSize": 7370,
+    "partial": [],
+    "projectRedirects": [],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [],
+    "redirect": [],
+    "partialFlag": [
+      "Shift.Count.words._unsafe_rec",
+      "Shift.Cap.binom._unsafe_rec",
+      "Shift.Cap.bitStringsWithOnes._unsafe_rec",
+      "Shift.Exact.pairAll._unsafe_rec",
+      "Shift.Positive.keys._unsafe_rec",
+      "Shift.Positive.wt._unsafe_rec",
+      "_private.AgExactUnsigned.0.Shift.Exact.dedup._unsafe_rec",
+      "Shift.Exact.bitPositions._unsafe_rec",
+      "Shift.Exact.extractBlocks._unsafe_rec",
+      "Shift.Depth.bin._unsafe_rec",
+      "Shift.Depth.tail._unsafe_rec",
+      "Shift.Depth.sums._unsafe_rec",
+      "Shift.Exact.toNAF._unsafe_rec",
+      "Shift.Exact.nafPatterns._unsafe_rec",
+      "_private.AgExactSignedMain.0.Shift.Exact.sdedup._unsafe_rec",
+      "Shift.Exact.oddExp._unsafe_rec",
+      "Shift.Exact.oddPart._unsafe_rec",
+      "Shift.Exact.SignedDyadicDag.wireDepth._unsafe_rec",
+      "Shift.Exact.PosDyadicDag.evalWire._unsafe_rec",
+      "Shift.Exact.SignedDyadicDag.evalWire._unsafe_rec",
+      "Shift.Exact.PosDyadicDag.wireDepth._unsafe_rec",
+      "_private.AgExactSupport.0.Shift.Exact.dedupS._unsafe_rec",
+      "Shift.Matrix.evalVirt._unsafe_rec",
+      "Shift.Matrix.totalWidth._unsafe_rec",
+      "Shift.Matrix.dot._unsafe_rec",
+      "Shift.Matrix.runCarry._unsafe_rec",
+      "Shift.Matrix.ValidSlots._unsafe_rec",
+      "Shift.Matrix.evalPlaced._unsafe_rec",
+      "Shift.Second.evalFwd._unsafe_rec",
+      "Shift.Second.vdot._unsafe_rec",
+      "Shift.Depth.cover._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

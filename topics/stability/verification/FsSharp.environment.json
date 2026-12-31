@@ -1,0 +1,44 @@
+{
+  "roots": [
+    "FsSharp"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 26,
+  "declarations": 1189,
+  "kinds": {
+    "theorem": 830,
+    "def": 276,
+    "rec": 21,
+    "inductive": 21,
+    "ctor": 41
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "closureSize": 5643,
+    "partial": [],
+    "projectRedirects": [],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [],
+    "redirect": [],
+    "partialFlag": [
+      "Breakpoint.pref._unsafe_rec",
+      "Breakpoint.size._unsafe_rec",
+      "Breakpoint.ext._unsafe_rec",
+      "Breakpoint.minor._unsafe_rec",
+      "Breakpoint.dot._unsafe_rec",
+      "RootThree.Poly.test._unsafe_rec",
+      "FiniteShift.scalar._unsafe_rec",
+      "FiniteShift.Seven.val._unsafe_rec",
+      "FiniteShift.Visit._unsafe_rec",
+      "FiniteShift.decideVisit._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

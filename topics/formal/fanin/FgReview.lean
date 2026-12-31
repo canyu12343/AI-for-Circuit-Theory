@@ -1,0 +1,35 @@
+import FgSearch
+
+#print axioms FanIn.Sample.sq_exact
+#print axioms FanIn.Sample.smooth_energy
+#print axioms FanIn.Sample.smooth_markov
+#print axioms FanIn.Sample.coll_eq
+#print axioms FanIn.Sample.gap_energy
+#print axioms FanIn.Sample.count_bad
+#print axioms FanIn.Sample.good_law
+#print axioms FanIn.Sample.uncovered_bound
+#print axioms FanIn.Sample.cover_all
+#print axioms FanIn.Sample.sampler
+#print axioms FanIn.Sample.Tested.stagger
+#print axioms FanIn.Sample.Tested.margin_at
+#print axioms FanIn.Sample.Tested.reduced_bound
+#print axioms FanIn.Sample.staggered_bound
+#print axioms FanIn.Sample.back_step
+#print axioms FanIn.Sample.transfer
+#print axioms FanIn.Sample.shifted_count
+#print axioms FanIn.Sample.collision_of_mod
+#print axioms FanIn.Sample.event_mass
+#print axioms FanIn.Sample.weight_four
+#print axioms FanIn.Sample.block_collision
+#print axioms FanIn.Sample.four_slots
+#print axioms FanIn.Sample.realize_target
+#print axioms FanIn.Sample.positive_sampler
+#print axioms FanIn.Sample.risk_energy
+#print axioms FanIn.Sample.record_energy
+#print axioms FanIn.Sample.four_slot_risk
+#print axioms FanIn.Sample.all_prefixes
+#print axioms FanIn.Sample.retained_all
+#print axioms FanIn.Sample.work_exact
+#print axioms FanIn.Sample.over_bound
+#print axioms FanIn.Sample.capped_sampler
+#print axioms FanIn.Sample.capped_risk

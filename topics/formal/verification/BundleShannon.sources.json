@@ -1,0 +1,590 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "BundleShannon"
+  ],
+  "fresh": true,
+  "modules": {
+    "SlWords": {
+      "sha256": "3debf8a4a47fbc56c41db57ec85d17f42984edb1d16ef90bca1ab0c89c411d92",
+      "deps": [
+        "Std"
+      ],
+      "key": "fbb51122ee64f235b8e1df98788dfb983e36492ffa6dc0833d9e635724d2de77"
+    },
+    "SlRun": {
+      "sha256": "4b932b2ce11f9b95921517d81db59d99726a4b451d0e9601081230805fa4a35c",
+      "deps": [
+        "SlWords"
+      ],
+      "key": "13d94de10e419153813386a23f48cb34879c6f834495fab7e5946fd83a96ce3a"
+    },
+    "SlTrace": {
+      "sha256": "85c6618e21330f30b895c16f5f9f52fa773ca66403b29cd72bd0722409a327ff",
+      "deps": [
+        "SlRun"
+      ],
+      "key": "d4f8207652b2f188bf05121d25b5992332c59be4be238ae5bc1e034918340bb2"
+    },
+    "SlList": {
+      "sha256": "1931cc60d0d513381eca011cc67220892e4a6608e5f34fa42267cff0b7ee034f",
+      "deps": [
+        "SlTrace"
+      ],
+      "key": "93682c801a8939d4f07c6c62262797755d20bae7b475b51254b799e7b507fadd"
+    },
+    "SlMod": {
+      "sha256": "0aaf4ae844bd8a03fb189ed0171929e7b11b2125aa83b37f962179d588483f2f",
+      "deps": [
+        "Std"
+      ],
+      "key": "0dbd2d6727e947521fa3efbe140afca399ed9dd30cc2cd552a79da884be24604"
+    },
+    "SlShadow": {
+      "sha256": "87b416691da14f930f322effebec33fbb84acb9e986c508a73ebfb67111841fb",
+      "deps": [
+        "SlMod"
+      ],
+      "key": "61b63c1b24ecb978dcda4e7a22a73c3b14570839b1695d49c8a346c3cd97d1b7"
+    },
+    "SlPhysical": {
+      "sha256": "0f98a2ed35fc301d8a9a6c49cfc32e36187208361d80569b64b480002467ef80",
+      "deps": [
+        "SlList",
+        "SlShadow"
+      ],
+      "key": "a2896160d6f6f68d976697c59a881480c07e2dc57776f60fe809112181b6212b"
+    },
+    "SlAll": {
+      "sha256": "8d2dda97225d03c0adfebc9d3922ae64156eb61f973ab195507069303f2d6387",
+      "deps": [
+        "SlPhysical"
+      ],
+      "key": "41084e71f4e8ab2d4061428b44a3d963a03df99422e7ca6bcfc342defd1f2f19"
+    },
+    "SlCap": {
+      "sha256": "444def824c6a39f14d5eb5f5ff9161e2cad0835c3cd044ac18884468d8f43ab7",
+      "deps": [
+        "SlAll"
+      ],
+      "key": "bb299f6a0ce16a1960014f874f17f732598862f5267ec280b91c38329446f7df"
+    },
+    "AgCapUpper": {
+      "sha256": "a7f468e3fd97f5abc97e49861fb18061d480d2065099bcd3b5f366bc7815bdb0",
+      "deps": [],
+      "key": "30ee8f5c5471c8cb1e4c14245fa522ec00061b8940977b1bc3b520a22024514c"
+    },
+    "AgCapReview": {
+      "sha256": "77dd41911acb576ef57b84ee1a26120c93be50894b694ab7b32d21ddeca2af15",
+      "deps": [
+        "SlCap",
+        "AgCapUpper"
+      ],
+      "key": "c7357dd54faa4503b89169fb1239ad53e4a641403cb4acc9b9d7d1a45dfdc0a7"
+    },
+    "AgExactPairs": {
+      "sha256": "c39da9b06789ed9fbbd74146c86fd2067492c000a61370cbf8c4d284374ff9d1",
+      "deps": [
+        "Std"
+      ],
+      "key": "b3f54d8ac84853ca458859c402ce9168df087c87223773913fbd759b9e8711c4"
+    },
+    "SuEntry": {
+      "sha256": "6709a719dddff8fea4bc698ee6dec79b7fb57d82fc7421d1352cb3eaf81b6295",
+      "deps": [
+        "Std"
+      ],
+      "key": "6a73a6ebe952d291b180c2ab8d874d3ea755f992d0e0eb71f9aa1a2b4e3cecdb"
+    },
+    "SuPacking": {
+      "sha256": "66d40f8b99c84b5580255e6b803f4b0b089a5cd68a67a0c2b3a08b07b8ff1ffb",
+      "deps": [
+        "SuEntry"
+      ],
+      "key": "0fe658a69f8380967e5c4e9d5cd5b7bf2627b47da07e2160105228c860f7b738"
+    },
+    "SuModel": {
+      "sha256": "492cbbb50c4602441bdedab2d80f7aa6a4926176150a74269d30e317ec112abb",
+      "deps": [
+        "Std"
+      ],
+      "key": "8781a7f416d42369b37515eb61fc4da147fca82da67d8e10740031f6136e420c"
+    },
+    "SuWire": {
+      "sha256": "a1c5b9515ba57248e967694dfc8e6c5f6e33abff02e7d3b3bcb6d78d4afded5d",
+      "deps": [
+        "SuModel",
+        "SuEntry"
+      ],
+      "key": "52defff8c79795abb7f00b85353389e88d01c2cf40990185890935e2dcfc634a"
+    },
+    "SuCompile": {
+      "sha256": "cf6d45e96fc9d6b311a0b81a2bd3b1191712bf45a252342f94e2bb0ebc649328",
+      "deps": [
+        "SuWire"
+      ],
+      "key": "ee8a4f0b4703f0e95f749b44dfb8f77d21a7d8d03f7b6d8d76eecff91051ec69"
+    },
+    "SuReview": {
+      "sha256": "12092b1fc826827bee8033c12ae3792b5d7c425ba99e9c1ec10317a0db0dcc94",
+      "deps": [
+        "SuPacking",
+        "SuCompile"
+      ],
+      "key": "7792cd0171e447ecc980cd1d42d9e66ea553aad9a1c8ec4008bbee9890557dd4"
+    },
+    "SuDepthWeight": {
+      "sha256": "fe47a1fe09245fd9fae06a0bac231df8c549b6e2be82a4815d915dba3895f2c0",
+      "deps": [
+        "Std"
+      ],
+      "key": "ce1c4e27f9ad1a5045f017ba2f2247699e1d1265e492a52ecb29592efe59cf25"
+    },
+    "SuDepthPlan": {
+      "sha256": "cd4b5133314a9511c252a82fd83688472f0fab896e57c141d740fdf7a0141c43",
+      "deps": [
+        "SuWire",
+        "SuDepthWeight"
+      ],
+      "key": "d0740f8a418ced33edc73067d8604c636d81e5286dca4443697a49196cec3733"
+    },
+    "SuDepthTable": {
+      "sha256": "3808a94547906f6e614a2e98abb5361055dd6d691c3274cac08985882e788603",
+      "deps": [
+        "SuDepthPlan"
+      ],
+      "key": "b79ecdd5fe8123baa699abb4b1693db6434cdc2a78fdb67841ef9910c08cbee3"
+    },
+    "SuDepthPacking": {
+      "sha256": "50b6bb4ed19b82faf0d7487eddda4dad1bb5f20d3d7dd6b7b9d8d2f95026cd9c",
+      "deps": [
+        "SuEntry",
+        "SuDepthWeight"
+      ],
+      "key": "56f4956c8ce1365a1e71590d09617f88520c8a0b5ea99e2712161566c66d11ca"
+    },
+    "SuDepthPacket": {
+      "sha256": "8e1f5fb0500c1d6189a2bf030f46e37fcaac8afb9954835ffdcc1e8f26a8b2e9",
+      "deps": [
+        "SuDepthTable",
+        "SuDepthPacking"
+      ],
+      "key": "9fd51e6872e2bc9a0d1f5d74dc7a62ab55494bb2bf1b7aefbd7fbe9c7bda7fbf"
+    },
+    "SuDepthFold": {
+      "sha256": "3e3b9a4bd4c3c4d0d5d06ab61e2845518e45715bb7b5e6eb5857199c8b54a119",
+      "deps": [
+        "SuDepthPacket"
+      ],
+      "key": "9e38a1f0a8c1ecae4ed95a26647933330dfedb33951fd36f7e10a2644c8a6c25"
+    },
+    "SuDepthClass": {
+      "sha256": "738beafb50f05491f79eca6ff6774eb5a13d851737a06bdfdfe404536335ec2d",
+      "deps": [
+        "SuDepthFold"
+      ],
+      "key": "83c0d6114bab88df6da294f006f06527116763f7d33f325df98803695f5adea8"
+    },
+    "SuDepthGroups": {
+      "sha256": "f13e02e146d1b2ad3e1738310c22002d94db5b4043932a5292883860a34378c4",
+      "deps": [
+        "SuDepthClass"
+      ],
+      "key": "6399da54c77024413c86b5edddc9b150f7a1dc4ddcab9fb670d0198f3bab876d"
+    },
+    "SuDepthFinish": {
+      "sha256": "06ae75ca6bf2cf72ba4ad062d9d16ece91d62a8bff931e3b1f02df4628a8c5bc",
+      "deps": [
+        "SuDepthFold"
+      ],
+      "key": "00b1fddec4fdb7cb5578a2953883d099596feaa4542221f03be9a62de871696b"
+    },
+    "SuDepthReview": {
+      "sha256": "aaaab9483a4f0b373af3eb6306ceff402ef6629de3b0ab719d2f5c2ced361d25",
+      "deps": [
+        "SuReview",
+        "SuDepthGroups",
+        "SuDepthFinish"
+      ],
+      "key": "5196551544b38beb654264023af60d4af6f343055098135ca2e1410018423283"
+    },
+    "AgExactUnsigned": {
+      "sha256": "874d73eac7a44243d415d3b96c0417fb01b0189468fa853a2c0945bcba37fd95",
+      "deps": [
+        "SuDepthReview",
+        "AgExactPairs"
+      ],
+      "key": "5d771af1bd0a465650d73ed56057290db1b63588ba14a64fab1b607417153e94"
+    },
+    "SdTail": {
+      "sha256": "302c667933ff5700fe799c53224e06c875433c0c3468919251072692d4473ffa",
+      "deps": [
+        "Std"
+      ],
+      "key": "b8913997ece9509a2092e3a07fcd2e4be82ea1cb14214353faf8e7e8c7c8e09b"
+    },
+    "SdGates": {
+      "sha256": "61a692bf69256b2d4a5168cc09ce5f264c731fa9c8f238c41363835ae98d682f",
+      "deps": [
+        "SdTail"
+      ],
+      "key": "5a6c8fd664f8985f4b6110d674c5ef03cee81448e744cf1df62a4f944165f2e7"
+    },
+    "SdPaths": {
+      "sha256": "7cdc86c53a14599d2192c637e1a93b12706e48896eb40580eeb3d3f38c238b18",
+      "deps": [
+        "SdGates"
+      ],
+      "key": "76cdc1527b49ecb1677015810cdb9c65b1aa6334d7adb65e2410b6be8e941060"
+    },
+    "SdDigits": {
+      "sha256": "0366baffa33d00c0f675937ec194892b0b19affc563754b309295de1cbe763c6",
+      "deps": [
+        "SdPaths"
+      ],
+      "key": "931f1b71f098430b77d3091580cffcb90815cf978e4d688ce607ad1338955eae"
+    },
+    "SdTruncate": {
+      "sha256": "b6b2e568b410dfee132e5885097eae95ce7383c3a57f3625fbe43ef626b2b8e8",
+      "deps": [
+        "SdDigits"
+      ],
+      "key": "793fe01e55ad7da3fbcc16baa7d2c689416097f591d056eb10516c996c28f48d"
+    },
+    "SdHigh": {
+      "sha256": "0809cafc5715bd060f0a7ab74a6d5489b8c8112a8b734f35732cffee18064e20",
+      "deps": [
+        "SdTruncate"
+      ],
+      "key": "35d3ebad8b272f486bfa4220c6979e21f618935a87d0ee035b110cd2159efa18"
+    },
+    "SdCount": {
+      "sha256": "192733a9be5290fef799c408bb2b2e07b15a34ae2ef225a0947a53c7fcef7ac9",
+      "deps": [
+        "SdHigh"
+      ],
+      "key": "2809d2ea30868c5303dbbc9efef15698824b429ba6a5c943fe110028718d9568"
+    },
+    "SdWeight": {
+      "sha256": "22b191c5657fb29ae3b3fdb0835110f3554993d6aa583aaec9bc0f1829d06153",
+      "deps": [
+        "SdCount"
+      ],
+      "key": "f5b024a2f3161357f3ce4420713e6c5e72cc79c4fcd33157ee1ab7e9caf9a3b1"
+    },
+    "AgExactSigned": {
+      "sha256": "07c60afcc019cfd7e19353c1d21dc368228d6d1e965407b764f061c962167221",
+      "deps": [
+        "SdWeight",
+        "SuDepthWeight",
+        "AgExactPairs"
+      ],
+      "key": "4b09730fc28ba3ba9750c844a6eab9559f612bc73cf9e9ae73559887e7dfd8ea"
+    },
+    "AgExactSignedUpper": {
+      "sha256": "604b57fb21971efdc1f21082482e94aa2401aac6242ca3e43247ee9ae6c9173c",
+      "deps": [
+        "AgExactPairs",
+        "AgExactUnsigned",
+        "AgExactSigned"
+      ],
+      "key": "7d6e8b84220497cebe90e130ef94d59a1be2c57736f8671a02392d42c7b56166"
+    },
+    "AgExactAsymp": {
+      "sha256": "9a62d00f4638aff5501a96fdf7be3e971a52f0a6b0b96d876fce0cce5f251c3c",
+      "deps": [
+        "AgExactUnsigned"
+      ],
+      "key": "700d2c1182d4f488db791cd85ee0159e76f2f44f73767ab7bc103392b9baaf49"
+    },
+    "AgExactSignedMain": {
+      "sha256": "d309f970a5214d37b653eeba30f6786dd46f4bbf11cae4fba023fc151041dd78",
+      "deps": [
+        "AgExactSignedUpper",
+        "AgExactAsymp"
+      ],
+      "key": "bce13be703326601b55b27a13a13f6095cfae5f0e24810a5673ea238843b1055"
+    },
+    "AgExactReview": {
+      "sha256": "67393d801e845d22ba2788ef57dff38b5bbb4cf9878ec5dd483f3c83f219d34a",
+      "deps": [
+        "AgExactPairs",
+        "AgExactUnsigned",
+        "AgExactSigned",
+        "AgExactSignedUpper",
+        "AgExactAsymp",
+        "AgExactSignedMain"
+      ],
+      "key": "a93cca13ff4e241f83852454c82496ee84f1034c5c726b654dcf8506fcaced4e"
+    },
+    "AgExactOutput": {
+      "sha256": "580576985d6f0cf0e0a38781b031b366c62df171f30545533e979d497828c044",
+      "deps": [
+        "AgExactAsymp",
+        "AgExactSignedMain"
+      ],
+      "key": "e39a2c90eff5651fef2c2ff2c9cae30221c033fb512b3c0cfa79ea7b12801506"
+    },
+    "AgExactDyadic": {
+      "sha256": "44a821b7629054cb8e7981f09f0dc3c2e619dfcb078042ba2a885d5f9c72e063",
+      "deps": [
+        "AgExactOutput"
+      ],
+      "key": "66297452947d05170291cc529ff8337b524bfa944bbd21be233d159ae04cd7cf"
+    },
+    "AgExactSupport": {
+      "sha256": "a27019ab47371d739059372b0a9f3edb0fc8ee306bb1ff7254a652d26a0667b7",
+      "deps": [
+        "AgExactDyadic"
+      ],
+      "key": "9e0dcc9fa8e58628dda58f77ef112124d19e39a83738378014fd480e5dc8a009"
+    },
+    "AgExactClosure": {
+      "sha256": "90dac16d8e091b20c478e47f718a9be047a6f6547e27c1546e3155cb70ab99a3",
+      "deps": [
+        "AgExactReview",
+        "AgExactOutput",
+        "AgExactDyadic",
+        "AgExactSupport"
+      ],
+      "key": "1ad3323215ddae423e247e6f711348b2776ba16f7b2a63b178a045008d056603"
+    },
+    "AgMatrixPositive": {
+      "sha256": "3f378ebfab07c89b529b5f1167fd2a77873958e3e7fded9c87a9b5b039ac9946",
+      "deps": [],
+      "key": "747c4a521d0d0774f0663aa8e0201edec8bc48438021a3a708ac1ae6171e6395"
+    },
+    "AgMatrixReview": {
+      "sha256": "125e3770f1f24f89d6c558d37df57a318abeb4a966300c26a0bca2ecc52e6f18",
+      "deps": [
+        "SuReview",
+        "AgMatrixPositive"
+      ],
+      "key": "5f66dcfeb29d3550a4be08de56a128f8b1ee7620f6bb7d79b402b8f27a8a828d"
+    },
+    "SlBalance": {
+      "sha256": "08479fb0a0fe1227982452c0913cbcde50da183ebf9cc5f4a0d73524a9da2bde",
+      "deps": [
+        "Std"
+      ],
+      "key": "38c731a99861a439e69bffeaeeaab5cb17c77eca3d4c0c2e1718106ece24b3b2"
+    },
+    "SlUpper": {
+      "sha256": "4c94833867563395c56f3bcd2d876d2e5a50a8c5cb5eea553604078111a1e687",
+      "deps": [
+        "SlBalance",
+        "SuReview"
+      ],
+      "key": "0bd480acf7d677c5e4ea89d7bde4a3a467cdb5ad929f9420254025551c63069b"
+    },
+    "SlGrowth": {
+      "sha256": "1e3e59589ec9dd6ffe0d578a0e6ca008bdeb7e82b8fcd3787b7efeb644c2ab51",
+      "deps": [
+        "SlCap"
+      ],
+      "key": "d04f5f8d7ae0ac91660233456e5637b6e1d62182dd4473c3af7d584dc3ee76b3"
+    },
+    "SlPowers": {
+      "sha256": "cf59833c74482a72f1022597de6578da7107cf89d28e4d0b423ddf875f6eef1a",
+      "deps": [
+        "SlGrowth"
+      ],
+      "key": "6d829e39ea512ab6688e41be1ba643aac1f8714117cf1dc20fb055036e199ee9"
+    },
+    "SlOdd": {
+      "sha256": "a10b5d8cae32294941facbcaddc7ce24b58ab57fd4bcac83cded38bd184f4c85",
+      "deps": [
+        "SlPowers"
+      ],
+      "key": "61380b5940a4f8646feb747b32ef02b3fd4c747c5efd1732f9ba58b7411ef8f8"
+    },
+    "SlTail": {
+      "sha256": "e4c37ae9f27f3940611521d3bcf8899e457e7651f5fa3e5d3e1cdba469a8e621",
+      "deps": [
+        "SlOdd"
+      ],
+      "key": "b4ed4aee0588c5763933e809afb0ae8fb9210404a81c06bf8c01a0c1f6792d48"
+    },
+    "SlMeet": {
+      "sha256": "9f033cf778dee4b0cb52de108d864a06809c4181997e72b38599feb6484ffddb",
+      "deps": [
+        "SlUpper",
+        "SlTail"
+      ],
+      "key": "e1b98c9ca30d7e2f4f180963146926bc2a8c1a2c0271b1c07246332137204d74"
+    },
+    "SlWindow": {
+      "sha256": "852c8c9df7dcb615f57274eb1b9207e97112f3ac5e8e7cfeb6eff5fa58080ac0",
+      "deps": [
+        "SlMeet"
+      ],
+      "key": "be03c3f17e5c83b8543baca4c9b12e7d6f6bd47a84d0b87dfec7b53db3a49581"
+    },
+    "SlMean": {
+      "sha256": "74e2ebb145a7b387465d3e06b5831501c2252de52478278fdd1469c35e6a5ebe",
+      "deps": [
+        "SlWindow"
+      ],
+      "key": "bc7453fc018813e0db85060ad123684560aa7c52218d4b7ba2d813511fb50ed4"
+    },
+    "SlPrecision": {
+      "sha256": "760fecacbe2332b541b6044f021b7aa0f945551361a0915b6362a928b3f0828a",
+      "deps": [
+        "SlMean"
+      ],
+      "key": "22a808e851410f656e8b062bf267917ad858ed3169c671d40298d9b7d6cdf910"
+    },
+    "SlSharp": {
+      "sha256": "4d8a5ceece740c8711ba2d9fc81d486d0c4a0bf9b1d651c8cfda7f02617b71f5",
+      "deps": [
+        "SlPrecision"
+      ],
+      "key": "7c0ea2f350fb4cf82bd28ce3798172d4172899ebf54d049994d33d2aa141a512"
+    },
+    "SlReview": {
+      "sha256": "74d3cd756b864ba2c95fc49d4cf61676504d7ec25e693dc3ffba2bb9bab600f9",
+      "deps": [
+        "SlSharp"
+      ],
+      "key": "00065807d4aa6291b0658a0e655583fcf27ce5b67833426e863c8f94622a66f2"
+    },
+    "AgSecondCover": {
+      "sha256": "21ed6032acf591b56aa17527b13d40517535df2b7715d60e0f6362a6eb054472",
+      "deps": [],
+      "key": "d9b5749d55dfc53213724198521c2c42d9598c581545256a60d9413992815e32"
+    },
+    "AgSecondNested": {
+      "sha256": "1c66dbdc9e59b420e75b40af507ac49fb62d4c8e4be456c71b60d14f938dc450",
+      "deps": [],
+      "key": "187a249d9a2e62ad1f93e8950d9ff093c4f13b09d9c2bf539335775ec4137d50"
+    },
+    "AgSecondReview": {
+      "sha256": "0a0ba635602f67edabb7530221aee5bc3b13ea83632d0af5c4a3e69d33ada5ea",
+      "deps": [
+        "SlReview",
+        "AgSecondCover",
+        "AgSecondNested"
+      ],
+      "key": "8857b06503b1a784fabe2d22a9705650cbb6b2d8c09d76bf6543b16a4a0b168b"
+    },
+    "SlLefevre": {
+      "sha256": "23b7972141a0b09960c97c9da7cf75b107569ddd3f890691601fd3096f9505e4",
+      "deps": [
+        "SlReview"
+      ],
+      "key": "c663d16e7737386dc1cf2c80078ebd396127676a09ddfc5931c5a5cfe4f0c3b7"
+    },
+    "SdNonadjacent": {
+      "sha256": "b3b58dc849563d6ff13dcfb5085fe969f9fdbdf90496ce375486adc6b337573f",
+      "deps": [
+        "SdWeight"
+      ],
+      "key": "0742983f6b750ad77681da44fceaaac8c23679a506a662b8dcf28e2fd60c61a1"
+    },
+    "SdVolume": {
+      "sha256": "d992c1df12c5f06a923f532453413158b8849f0115a4619db402d3f5dfe6cb72",
+      "deps": [
+        "SdNonadjacent"
+      ],
+      "key": "1b17dd12b991522efc31d1e98ed4afb1dcce0780488325ad8b41499551ea5dda"
+    },
+    "SdPopulation": {
+      "sha256": "4af7afc61bd3af8b061d442d4337f8dadffa596aa402e52f2866bb206f9a9300",
+      "deps": [
+        "SdVolume"
+      ],
+      "key": "ad47db9c47e0d93a9d62980c49c0b38ceee105f268a51ebd7d6f455c3c29b156"
+    },
+    "SdBenchmark": {
+      "sha256": "58371fd3de7942adbe4d1f570846cfdcca9d6e6c77e6bdd11105591645a5e0a1",
+      "deps": [
+        "SdPopulation"
+      ],
+      "key": "9dfd1c9cdfa8ed1a5ccb02058afd1c152e0e9798c3b3240e73932d974e7f8bf1"
+    },
+    "SdOdd": {
+      "sha256": "dd074a6cbaf2c3a9bc20fb4c6e928ed40af4504fe4d5ad57776fe1be7d539bff",
+      "deps": [
+        "SdBenchmark"
+      ],
+      "key": "dd2a69a409d56e98518f88b3fe7800562dd0ff8140356754f5c98faef318916f"
+    },
+    "SdMean": {
+      "sha256": "6a31ccff9ba86e98c4eddc91ec8d79413cd99f8e6dcd7ddc82c584d4990d5df9",
+      "deps": [
+        "SdOdd"
+      ],
+      "key": "acc5ba74e5e8dd13722a12ad1332df0dfd6b77a0d819fe858d2321faa6f4035d"
+    },
+    "SdGrowth": {
+      "sha256": "d7ff1e39f2a05ebadd3695c310de1812afb312114bacb6b81f2dce13c43f12ab",
+      "deps": [
+        "SdMean"
+      ],
+      "key": "c2d1290c0ba2bff5fc15de9b819b12f2f90470284340b839ceae46361f587117"
+    },
+    "SdOuter": {
+      "sha256": "b6eeb35268d5dad910003e9a700c2bfea4aad7370863a00a53d7415658c64a70",
+      "deps": [
+        "SdGrowth"
+      ],
+      "key": "e407144254a68bba33ee4694a3b01a7f64437cb6ee72678668d9fd9c192a915a"
+    },
+    "SdUniform": {
+      "sha256": "90c5cc7071d48d0895c092d30be3547f12a468fa13e0365908320365baf3c711",
+      "deps": [
+        "SdOuter"
+      ],
+      "key": "7233a6754286a6fedc1ffededb0efb362b985c98d5424c81602d575f5033400f"
+    },
+    "SdReview": {
+      "sha256": "0dab18d8220a25052859b41029d488944411887b020f093ed9a1e475ce89076c",
+      "deps": [
+        "SdUniform"
+      ],
+      "key": "93f11765a3b8d5d8f35b4252557df9715d4646f6bfef5969936fc31c8dc585e6"
+    },
+    "SpMean": {
+      "sha256": "62081f2a33a79537c67a5ff0d84f9a5bab0b84e279eda3d1f79c4d51478a523a",
+      "deps": [
+        "Std"
+      ],
+      "key": "5f66f016b2bc5bbba07e118ada008d2f77047c2c1c5cd1cdca81af0b5cfcd8cf"
+    },
+    "SpCover": {
+      "sha256": "8248e1e8f18bfa25ec607185bc98850a4abe7f44fe367f82652c92ea38a1b049",
+      "deps": [
+        "SpMean"
+      ],
+      "key": "2753fe164864a25eb4309041b883a78935a72789bba99ea1487e20ff1d503eec"
+    },
+    "SpReview": {
+      "sha256": "4c92d41ac65009b871145546d43ad56562b336223434d6662a5e22c591650f2c",
+      "deps": [
+        "SpCover"
+      ],
+      "key": "ebc7549d754a4f50a154f88f24e67bf777348c4a14e2d443c63145f5b5ebe15d"
+    },
+    "ShiftReview": {
+      "sha256": "909421cac31842ac783b90e0b71a37712dc5dc15b62bc38d2642b605a4b27dc2",
+      "deps": [
+        "SlLefevre",
+        "SuDepthReview",
+        "SdReview",
+        "SpReview"
+      ],
+      "key": "49acfdec0bc60bdc82c464752f8b67d990307a5b71b8239db346466769055710"
+    },
+    "BundleShannon": {
+      "sha256": "d4525380464fd4098e4655ff67bf7cd905057a99c75da3f451c5894776f26694",
+      "deps": [
+        "AgCapReview",
+        "AgExactClosure",
+        "AgMatrixReview",
+        "AgSecondReview",
+        "ShiftReview"
+      ],
+      "key": "325077ffa257def8eea852b81dd5abaf895589afc0ad8f8f41f15e2403ba04f4"
+    }
+  }
+}
