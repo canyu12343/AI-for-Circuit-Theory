@@ -1,0 +1,384 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "QfGlobal"
+  ],
+  "fresh": true,
+  "modules": {
+    "QfCarry": {
+      "sha256": "c853cce6aad352e099f2e7e35eda05a4cb0ec9d90f2c40f9deeb7c9997d934ba",
+      "deps": [
+        "Std"
+      ],
+      "key": "cde5006fabde1434626094a6fc92d3301d858d7c29efa83c6676a8caaadc696f"
+    },
+    "QfMinor": {
+      "sha256": "922229fdecbe874cb2f5efaf3dd487d1658ad9d0d3b4879cd6f54c315836cc29",
+      "deps": [
+        "Std"
+      ],
+      "key": "8512b5a3063d81d100973e295eae57bb9a6b321f11e486b027a5aaba75ad8181"
+    },
+    "QfPrivate": {
+      "sha256": "bbe80f3de9366d3d9a2576dc9b35c74fa8f76f6ad9ce9863fd930f5b4467f0a4",
+      "deps": [
+        "QfMinor"
+      ],
+      "key": "1aaad382cb709e5096cfae1df3a3bdb2cf853e93f42abf4523a724874e147c57"
+    },
+    "RootArithmetic": {
+      "sha256": "443b838f37356781e824c3bdbff1f3e89f7d5a943de1decbbd463743db1e0f71",
+      "deps": [
+        "Init"
+      ],
+      "key": "450a8c86ad789e9a943b85497d4281688cc629c1c66f87372f79d98b2477a096"
+    },
+    "RootForms": {
+      "sha256": "2039a44ce947ea00c5832a6cb1d94ed82482116245dc2c00cdb2bbd12bd98309",
+      "deps": [
+        "RootArithmetic"
+      ],
+      "key": "69454a70ada8a25b21edfdb86063fe3cd05787a515a92f33b7660db6b0af384e"
+    },
+    "QfSlots": {
+      "sha256": "47471916c197c0d0d0dde73321046a015cec84d81f59056fa66888c0e3b6689b",
+      "deps": [
+        "QfCarry",
+        "QfPrivate",
+        "RootForms"
+      ],
+      "key": "4af11bc61887966f7543d9dae8e65dbfd70bd69e966b0a1c0b36e7a4d6304549"
+    },
+    "QfExpand": {
+      "sha256": "58f2132f0e6841ef40c00e3a9e26a78914ac90bd37674e76ec94e3ee6f0b413c",
+      "deps": [
+        "QfSlots"
+      ],
+      "key": "61fde44732a5838e3bd650ea0a4efae3f5c95d362fde6701eede63fbe837be21"
+    },
+    "Valuations": {
+      "sha256": "d1be99653051105bdc3daf85ffa7e1502acfd821d04798e6a41d44e6b80e5a11",
+      "deps": [
+        "Std"
+      ],
+      "key": "685c2367e7027490d8961142d28d944b6891cbc4210521cbc4b02cc5301788f5"
+    },
+    "Factor": {
+      "sha256": "e9d4552607bc28a567575d3f0e9f6bb4f852ce18f6f41ae5880f3b05f92ebeee",
+      "deps": [
+        "Valuations"
+      ],
+      "key": "3685a59a0b0abd6bc9fb3e588c107ed56a0c8df515c2a49c415fce41b24c05f4"
+    },
+    "AdditiveCover": {
+      "sha256": "325963fb9c0e7125a6eb384ad6a6a883ff4cb577f5d8b177cb46a06c315a5491",
+      "deps": [
+        "Factor"
+      ],
+      "key": "ba3317084ba978e442e195998dc28dbbf4daf5900571214d0a4726c0f1a0361e"
+    },
+    "Mixed": {
+      "sha256": "6ba3d326de552d323c8dc720b5fb86d1702f8da5e68e17ab856a6c7e3696fd4d",
+      "deps": [
+        "AdditiveCover"
+      ],
+      "key": "4f9306c4cdac29ca748d2567f66e45dc1f7b99aa537e8ddcf7f1424edc0e43a3"
+    },
+    "LinearGap": {
+      "sha256": "7f6b67d20279af7f6f13dbb45b1cc8c0a4a3336208d4ffe16066a63a6232f3ac",
+      "deps": [
+        "Mixed"
+      ],
+      "key": "7ce61674e744fb680e69469b7572d4ee12553bd5c57fceee0b35f1f7b175eabd"
+    },
+    "Circuit": {
+      "sha256": "10362d6cf1933d33fc2c30d860858ea3299135b3cd11e557b6c759ef5b217108",
+      "deps": [
+        "LinearGap"
+      ],
+      "key": "706e426b71b76230e6c9380c41c068ddf6c95aafd679380148dd691d1dfc7f4b"
+    },
+    "McFree": {
+      "sha256": "0f097ae579755814c7ca6de9e9a95062983311337ea2bbb0aaee38d7b5ee56c9",
+      "deps": [
+        "Circuit"
+      ],
+      "key": "95d98aa8dda4d1c9788e5679f14874023978b04bbe62435f7f2f703d825059fa"
+    },
+    "QfLift": {
+      "sha256": "d22b5b5a9c806352f8259d28fe4c4d17b6cdcce10760e8d43af6c3aa8acc8d55",
+      "deps": [
+        "QfExpand",
+        "McFree"
+      ],
+      "key": "c776cf56dced9b4040cb8a8e0366c283569de8f9230a474e9075e0be563b89d2"
+    },
+    "DyadicClasses": {
+      "sha256": "07a8335b07bbb0f0598a0dd10375c5508677137326c23c97ff9e96dfc7a762ec",
+      "deps": [
+        "RootArithmetic",
+        "McFree"
+      ],
+      "key": "40a723c1f40a35ff6f816858f458780f9344b70a7675c5d49600e9854b7133a9"
+    },
+    "DyadicGate": {
+      "sha256": "cd6ba2957982340baa5511dbbdd61f7a8509eb553ada63a3432003f301369bfd",
+      "deps": [
+        "DyadicClasses"
+      ],
+      "key": "6846c72325f230ccde66f6ed3077b3b75b07265732780ba1e03c74526e20a50f"
+    },
+    "DyadicRun": {
+      "sha256": "1b75c2c53c81baba5c044e661ec7dd376febe0ed77509339eedc01ca35ad5631",
+      "deps": [
+        "DyadicGate"
+      ],
+      "key": "7f636a8b3f1d24e2c9542577e7f1459ad74f07f3dd7938108d638cc77e8593ae"
+    },
+    "QfPeriod": {
+      "sha256": "03af2399b30cc77ff04e0adc820245db70b266e3c3c6d144e9901297faf300d3",
+      "deps": [
+        "QfLift",
+        "DyadicRun"
+      ],
+      "key": "8b765630f231eeb7ee294c06e2cfe0f858b098066d86c717c20a0e93519c3f92"
+    },
+    "QfSupport": {
+      "sha256": "d7b3341d59149776c198c3c99cdbaff098a48adfd6f6f815afab817deaad4bca",
+      "deps": [
+        "Std"
+      ],
+      "key": "969c0a2087b929097608d4b0bd466414bc001be830b887bd61cf52c7d8798971"
+    },
+    "QfGrade": {
+      "sha256": "34773e1eef7cea432da57601c85d708169c63ca7088bb37b13deabc380b6979f",
+      "deps": [
+        "QfPeriod",
+        "QfSupport"
+      ],
+      "key": "66ae5273b0ab76a78a25fddcedc3a97d6a2d0cd97836cb068d18f8c6f1933ad2"
+    },
+    "QfProject": {
+      "sha256": "e4ba3c15ec621687e763862058879c52cbba1006a08387c19eb485153b2e30ba",
+      "deps": [
+        "QfGrade"
+      ],
+      "key": "3179b0d207d0738c2b664946f1e995ad70d5c3f7c073faf4a978cfd1f2b22e61"
+    },
+    "QfLast": {
+      "sha256": "19678cca857ab8ec903d2f42e68849265d5a8cf211ca8ff7d449b59e873d0bf9",
+      "deps": [
+        "QfProject"
+      ],
+      "key": "3df31e8b3dcc4598bc73a473df713060134c3effdf62219062376bd3f109db72"
+    },
+    "QfCharge": {
+      "sha256": "af82857fdcb63c39e6030feba760537b65add27cc06f830db7fc151a1b1d956e",
+      "deps": [
+        "QfLast"
+      ],
+      "key": "249d5c196c7c980c4f069720f7ed8a1de8d0ac1c95a1c36a2dd102e7e1ee0608"
+    },
+    "QfTransfer": {
+      "sha256": "2abe5f5227644e03ccd1ce4d288dc14ec5ae93b3fabacf3c1cc8ba8ca8608d50",
+      "deps": [
+        "QfCharge"
+      ],
+      "key": "c1027534b87d412ad46a143b3bf402f52f71d8dd37325d856db0a1cbc7f45e9b"
+    },
+    "CyclicPair": {
+      "sha256": "1e6e7d56f83fac9371afc042de9f8de31a2c9d1fb7c81ea2a62c69d30a4688db",
+      "deps": [
+        "QfLast"
+      ],
+      "key": "a1a9b5d6bf4ac1b55eb656e7d77be79e78dd20affe129ff0538bbe7ad9ed8502"
+    },
+    "CyclicCoarse": {
+      "sha256": "19ec8bd0c2f4e0f707c8e91727c4ae85f966ad7bd9003ba5249ad5ebafc6aec5",
+      "deps": [
+        "QfTransfer",
+        "CyclicPair"
+      ],
+      "key": "f0cfbc675558fc09e169673b357300a269803bf3132edf629adce22c8d918ea2"
+    },
+    "RootCycle": {
+      "sha256": "036902f1e52a13c78a62272be1b14ccd51abcb38dd2a26b90cccb90e40b96332",
+      "deps": [
+        "RootForms"
+      ],
+      "key": "d9a88a223ef64ee75393743cb80f8917b3022f283fa1280aeec15a10d8afee65"
+    },
+    "RootFour": {
+      "sha256": "050fb7556c95188b82eb93f9689e3bf684c90ff4f75b6cc43c75f338d41c4a1f",
+      "deps": [
+        "RootCycle"
+      ],
+      "key": "e270bb9719bd660111bc495e50895352f288c34c05ad3b3c804dc18eff27886a"
+    },
+    "RootPowers": {
+      "sha256": "63cb16460be2af9724f29cd5dbd506f06b29ff1a63425ee6f31b5efdfcd47b6b",
+      "deps": [
+        "RootFour"
+      ],
+      "key": "f371c1bafb02ad76c6d7f970c72626fb038472e935de71947d2320a63b829215"
+    },
+    "RootMoment": {
+      "sha256": "72d85724d6075af6531687b8ab78c7edd95bcb16268a7c5f25b2292941bcc16e",
+      "deps": [
+        "RootPowers"
+      ],
+      "key": "d0a50f50f274339ca8344163e75e4762d5e85674702e984175249fbd40d7f8e4"
+    },
+    "RootConclusion": {
+      "sha256": "3852add9f9550c9aff2874e1ee5ef4fe6caa95692a13f83c25748dcc5bbfd47f",
+      "deps": [
+        "RootMoment"
+      ],
+      "key": "2c468ade52527564a7aff86bed8df3a13a085c35c0e6d1c9a835fa90283866db"
+    },
+    "RootThree": {
+      "sha256": "af6b1de8175e6824328c60dba1804bd9b0910806b58ddc061bee0bf119176af5",
+      "deps": [
+        "RootConclusion"
+      ],
+      "key": "315d74bdd6a79a2273f84032e6bf8d2690c2cd7c979714d65de11c042706d78c"
+    },
+    "CyclicPolynomial": {
+      "sha256": "e4f34a62d9665d759b27c6e338aebfc7d6ac718f9355b8492848b37d46ab65e9",
+      "deps": [
+        "RootThree"
+      ],
+      "key": "36677336d0e96ca4ba8e703f9b4eede006119acd7906e92f076248f18612c056"
+    },
+    "CyclicFaithful": {
+      "sha256": "a3c817296654f8214a06913bfb4c311b318033c4894ae31ad2510fa517292481",
+      "deps": [
+        "CyclicPolynomial"
+      ],
+      "key": "7b28d6f9947fda4a5d42f08a86f4d3317709ef5545817180d4f1b2cea9910b7d"
+    },
+    "CyclicMonomial": {
+      "sha256": "d9a19741d1cc0871abf796f7f7fa03730945c7ab9f8b37e8f37ed898255712ef",
+      "deps": [
+        "CyclicFaithful"
+      ],
+      "key": "d2d7e76916507d2ae20d0cdcde16c01b81e8c7c50b779d1f92e3f4b2f79b2d9b"
+    },
+    "CyclicNormReuse": {
+      "sha256": "192d9fc16c964c22564b4cdf2cad5689e3f769d2909457162f078243e9b89c92",
+      "deps": [
+        "QfLast",
+        "CyclicMonomial"
+      ],
+      "key": "32f85b5f37ff6f9ce7e2a566f58f13a1cbcfc706d876dfde118ddc256412f1d1"
+    },
+    "CyclicNorm": {
+      "sha256": "282992f7e648adb80e6dc5040765f7a2c98a45495f16bc31f287bfa17ec37a45",
+      "deps": [
+        "QfLast"
+      ],
+      "key": "fdb37d01e501a6191b71375cb8d4c38b94d1fb714e578c9d142c06cbf04d51a5"
+    },
+    "QfTail": {
+      "sha256": "07d8d67a5b35c4bd7c1020b8ed33382e292c5bf18d57117e987ff6218262fb1a",
+      "deps": [
+        "CyclicCoarse",
+        "CyclicNormReuse",
+        "CyclicNorm"
+      ],
+      "key": "d1f8edbc7712c63ffba1ae2f90387e2dc18a1f3968fb2c825db19c2435666ffc"
+    },
+    "QfOrder": {
+      "sha256": "231e43919e0a3358f35e5eee7363fec101205d57414673be663c41ebcfc83983",
+      "deps": [
+        "QfTail"
+      ],
+      "key": "a912083584ae5ae777871e3657d7ad07cdb3ac6082666b44a6b2b993d36fe33e"
+    },
+    "QfApart": {
+      "sha256": "88540b2af1ce39a4f7a9830b9a710ede41ede438d98daafa06fb875791a0eab1",
+      "deps": [
+        "QfOrder"
+      ],
+      "key": "c957e853a4db0fca37976ff9f035a2392662792e2a673e9229ac9499320185d4"
+    },
+    "CyclicInvoice": {
+      "sha256": "e4d521720ac01eeaa986a860557f4f34c45f8b24b7d0674d3c262e6d2fd89b91",
+      "deps": [
+        "QfCharge"
+      ],
+      "key": "1443139cf3a0af0635cfab39f4bde5635eadfda63c731fff53c97348440cbbb1"
+    },
+    "QfJoint": {
+      "sha256": "dfe372c6df12ed8675f9bce9e0df3099f0c84af238afd86d5e1010b1f073509c",
+      "deps": [
+        "QfApart",
+        "CyclicInvoice"
+      ],
+      "key": "124a233b59cef70f864c79b0b3005e1f67dffef03a9a729995adbf0aafb01ccd"
+    },
+    "QfBypass": {
+      "sha256": "b6c71df21107dcd794f3a501a51b7ffd09447da154d49c66c54ef3a4fd82a28c",
+      "deps": [
+        "QfJoint"
+      ],
+      "key": "55ceb3b47eaba4ccc835450efc22032317b30897a8c51f77be57a2f81f48e534"
+    },
+    "QfStock": {
+      "sha256": "84e0ecf4204436b9a98f6a8074030fece95fce81d82e031aa32173310b720287",
+      "deps": [
+        "QfBypass"
+      ],
+      "key": "25e4231d9bf4abab1ab9d77b1c5878e46641bc627de9ee7b01689b933317440a"
+    },
+    "QfPurchase": {
+      "sha256": "0788181b34f551f6ed8caf1934d89f5f265a79f60a21693469b1e96fc7b459db",
+      "deps": [
+        "QfStock"
+      ],
+      "key": "0c7c64ca90a0df60236ab025380c90b1de51450d39cc5cb28e45b9499577fb6d"
+    },
+    "QfTerminal": {
+      "sha256": "a5eb4dff489b72915e493a6938d7b1c536c28e08c709560ad6b38be93dde276f",
+      "deps": [
+        "QfPurchase"
+      ],
+      "key": "d0efb3ba4578a4df2901d010b459770d5ab17df493f716efab885dd50eb3d292"
+    },
+    "QfFour": {
+      "sha256": "9b3fbec7ee92598f0a823bd67ab396946071deac0f2fece292f5d73e6f46c6d1",
+      "deps": [
+        "QfTerminal"
+      ],
+      "key": "37602e2cb98ba2460ed02646b10d2e6e502128e2dfcf3c149d33daba93160cbf"
+    },
+    "QfMinimum": {
+      "sha256": "847ec80ef93787d76c634739b0d40396adf2ea8465bc0f46d6be991fb8b39631",
+      "deps": [
+        "QfFour"
+      ],
+      "key": "8d431570fb0417f2a745dbd2c430aa0d1bfff9e203d8a814585661d2bac0870f"
+    },
+    "QfDichotomy": {
+      "sha256": "12646e7d0bb62ce8c9743896539a7e43d5359b0c67c7162ff96aaa14b6bae4c2",
+      "deps": [
+        "QfMinimum"
+      ],
+      "key": "704231ba7806caffea4fefb2c26129c23e6fa4ae08d9ecf08338edf61aa899aa"
+    },
+    "QfUnbounded": {
+      "sha256": "75ba8e11f2c79dffc71c84fd6287414aaa75dd2dc401fdc74e446c35cd033120",
+      "deps": [
+        "QfDichotomy"
+      ],
+      "key": "18b34c3d4cc7af67b290847e1070693b96951e14f10c7d7b502cb33bfb66054f"
+    },
+    "QfGlobal": {
+      "sha256": "5531e279e756b81ced7f6a37e959a483354d01b3ae022dc745ad958db0869602",
+      "deps": [
+        "QfUnbounded"
+      ],
+      "key": "947a0d25812f48d74f74226c547230fb40a64e83649e2d5667af9d339ba3287a"
+    }
+  }
+}

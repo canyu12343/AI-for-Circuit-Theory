@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "normalization": "UTF-8, LF, no CPU seconds, no trailing spaces, strip exterior whitespace, append one LF",
+  "output_sha256": {
+    "quartic_check": "288ecdf19fc4da6232fb655a48706fccafcb99236c2085f4c6d2b0bf57446245",
+    "four_check": "87f6c4e361b64277578cc0ca1a1e59037d8516479f2e77eb7040f56503f24bed",
+    "minimum_check": "c5117cea585dc5fd5d82554fe46acbbbbddc557c3368b3e69c9fb0c0e8210efc",
+    "determinant_check": "eb41a2846596e372e00e58e46c6489442f6b687d2b6e1822d62bb905bb57148e",
+    "three_run": "6eb308932e00db9bd3f8b68f7482910e7a2958358e3da39dcf52a061ea50b9ce",
+    "cubic_run": "38f07175d92ea689ac921eaac4a42623e6f960a536237fa7957dd4e9b3629dd3",
+    "catalogue_run": "9be0e1533f8b7692eae3255c5422d21f1e51a07d95ee0c52e3b330def74114d7",
+    "catalogue_check": "d6d6a9ea628da4eb81debdee749382600c004e9c6eeb06daf0b4fed0927f51f2",
+    "catalogue_partition": "c39edfaad57d89c6ad6ea1979db9221ceb1fc98d0a4d4ec6893e2bdc68fda672",
+    "catalogue_audit": "3fe49563ad6fd74020443a4d8120bd16eb2c26de4fbd8d064e8e33a655c4fb37",
+    "cubic_partition": "f85adea484b24c873010e02e7bb27cfd4d29358f35e1a40febb5fe0f14aa1395",
+    "height_cross": "fc832b7256fe30445b4bb7405761262f38393545d42db7a872020cdbc1b027db",
+    "degree_cross": "357b3ddf2fa1d2a072e04ec2a4459cd9fec7007fa360971f350eb1b4daa1c092",
+    "quartic-12-4": "0d227348a1906a28536c2950a308c9191242bcf1c2fad740a97e01ea405c8241",
+    "quartic-11-5": "01f5ccd8d8cf492b5bad81c24109c06407b85c7b69163709d93756954f90a75a",
+    "catalogue-2-4": "af8f8bbdfcc9d82835c15ce5b94b1b117da71ef80ea68326900ce8eb126f78e8",
+    "catalogue-2-5": "207ed3bf7624a6f490e8ac9789bfc32683132028e0e075e16a3e1a8eeb26385b",
+    "catalogue-3-4": "4ccdc67575d25c3d246a6c83177d91fcf535180ce5add91e81a13ec55e7da87d",
+    "catalogue-3-5": "27d46ef2e1af0eda5350600381c79a42e857572d4fb87c5b61e7a33e3bd04fb3"
+  }
+}

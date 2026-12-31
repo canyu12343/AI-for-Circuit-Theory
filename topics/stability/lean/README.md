@@ -19,6 +19,12 @@
 
 复算入口为 `python -B -X utf8 tools/replay.py QfDichotomy`，本版 50 个依赖模块已从源码逐个构建并通过 `leanchecker --fresh`。[源码清单](../verification/QfDichotomy.sources.json) · [依赖审计](../verification/QfDichotomy.environment.json) · [模块统计](../verification/QfDichotomy.counts.json)
 
+## 完整最优值的周期性
+
+[QfGlobal](QfGlobal.lean) 中的 `Breakpoint.optimum_periodic` 针对固定表的完整最少门数。辅助门预算由表的系数绝对值和确定。若只有固定预算的判定要求，见 [QfPeriod](QfPeriod.lean)，该界与表长和次数无关。两者的详细条件见[证明](../papers/uniform-period.md)。
+
+复算入口为 `python -B -X utf8 tools/replay.py QfGlobal`。[源码清单](../verification/QfGlobal.sources.json) · [逻辑审计](../verification/QfGlobal.environment.json)
+
 ## 其他入口与局部引理
 
 | 命题 | 模块和定理 | 复核界限 |
@@ -52,6 +58,14 @@
 [FsTinyMinor](FsTinyMinor.lean) 证明了所用非零分母绝对值至多 48 且不被 43 整除。[FsQuarticUpper](FsQuarticUpper.lean) 给出四目标的无条件上界。[FsTrim](FsTrim.lean) 将逆向搜索直接写成具体整数，不含“所有移位下都找不到”的无限前提。有限排除本身及 C++ 压缩算法与递归的对应仍要另查。这里的“七目标”始终指最早的 58 次目标表。
 
 复算入口为 `python -B -X utf8 tools/replay.py QfCuts`。[源码清单](../verification/QfCuts.sources.json) · [审计摘要](../verification/QfCuts.environment.json)
+
+## 七目标的单点归约与双点归约
+
+[FsOne](FsOne.lean) 给出一个完全具体的有限前提 `Seed` 和 $N=1$ 的精确门数条件定理。[FsSeed](FsSeed.lean) 使用四辅助分界，仅用这个前提即可推出 $N>26880$ 的精确奇偶规律。[FsTwo](FsTwo.lean) 再加一个小偶数前提，将门槛改为奇数 $N>1512$、偶数 $N>335$。检查项均为模 $(2^{61}+1)/3$ 的 [Back 递归](FsTrim.lean)。
+
+[外部验证器与手证](../residues/README.md) · [有限输出](../verification/seeds.json) · [FsTwo 输入清单](../verification/FsTwo.sources.json) · [FsTwo 依赖审计](../verification/FsTwo.environment.json)
+
+运行 `python -B -X utf8 tools/replay.py FsTwo`。两项有限否定由外部穷举支持，尚未转换成内核证明。四辅助的一般转移定理不依赖这两项有限否定。
 
 ## 七目标下界的前一版归约
 

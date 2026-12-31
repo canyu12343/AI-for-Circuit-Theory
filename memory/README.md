@@ -19,6 +19,12 @@
 | 换量词和接线 | 深度、枚举全部最优图或要求固定接线会改变资源上限 | [层数](../topics/layers/README.md) · [拓扑](../topics/topology/README.md) |
 | 扩大数字间距 | 无辅助门时先研究判定稳定。允许四个辅助门后，即便目标列表固定，最少门数也可以无限次变化 | [稳定性与振荡](../topics/stability/README.md) |
 
+## 复核新一轮工作
+
+- [所有目标表的最终周期](../topics/stability/papers/uniform-period.md) 与[四辅助分界](../topics/stability/papers/projection-zh.md) 都有独立 Lean 入口。前者允许的周期很长，后者在四辅助预算内压到至多 2。
+- [七目标的两个小参数](../topics/stability/residues/README.md) 给出构造和精确下界的分工。只验第一个有限前提便可用一般转移定理推出无限振荡。再验第二个，可通过另一条证明降低充分门槛。
+- [归档索引](../topics/formal/sources/README.md) 用模块名和源码摘要定位历史版本。读到旧入口的状态时优先看时间、依赖表及是否有独立内核复核。
+
 ## 继续研究的顺序
 
 1. 先读[证据索引](verification.md)，确认手证、有限穷举和 Lean 分别覆盖什么。

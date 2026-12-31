@@ -55,3 +55,25 @@ g++ -std=c++17 -O3 -Wall -Wextra quartic_verify.cpp -o quartic_verify.exe
 4. 可在本目录的独立副本依次运行 `three_run.py`、`cubic_run.py`、`catalogue_run.py`、`catalogue_check.py`、`catalogue_partition.py`、`catalogue_audit.py`。避免使用会替换留存证据的 `--record`。原稿里以 `peer/atlas4` 开头的命令从本专题根目录 `topics/stability` 运行。
 
 **证据范围**　三个实例计算成功不推出分类完备，也不证明所有分类前提。分类表的重建、符号证明的独立审阅与 Lean 进度分开记录。此批材料保留完整推演，尚无三目标排除及四次分类的端到端 Lean 证明。目录中还收录二次限制下的五目标与六目标工作稿，适用条件见各篇正文。
+
+## 同一批公开源文件的复算
+
+可从仓库根目录运行下列命令。驱动在独立临时副本上运行各项，不改动留存的表格，最后比对[标准输出摘要](../../verification/atlas4.json)。使用 Python 3.10 以上、GCC 和支持 C++17 的环境。
+
+```sh
+python -B -X utf8 tools/atlas.py quick
+python -B -X utf8 tools/atlas.py all
+```
+
+完整一轮由下列 19 项组成，均已在本版公开文件上通过。散列只用来对照两个运行结果。数学上的归约和程序分支完备性仍须阅读证明。
+
+| 分组 | 项数 | 核对内容 |
+|---|---:|---|
+| `quick` | 4 | 多项式等式、端口表重建、短公式和小行列式检查。其中的抽样不能替代一般证明 |
+| `three` | 1 | 三目标的 7,360 条留存记录及逐项五门构造。空表也须吻合 |
+| `tables` | 6 | 三次与四次分类表的生成、次数和符号分区、四次例外及搜索树复核 |
+| `cross` | 2 | 另一种高度与次数枚举，逐表核对所及记录 |
+| `quartic` | 2 | 第一例的四门与五门排除，各含 14 和 51 行 |
+| `catalogue` | 4 | 另两例的四门与五门排除，含第三例五门的二次代入 |
+
+可分别指定分组，例如 `python -B -X utf8 tools/atlas.py three cross`。加 `--verbose` 会显示各项的标准输出。若输出的顺序与存档不同，即使数学上等价，摘要检查也会报错。
