@@ -1,0 +1,45 @@
+{
+  "roots": [
+    "BundleScm"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 45,
+  "declarations": 1141,
+  "kinds": {
+    "theorem": 783,
+    "def": 288,
+    "ctor": 26,
+    "rec": 22,
+    "inductive": 22
+  },
+  "graph": {
+    "axioms": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "closureSize": 4890,
+    "partial": [],
+    "projectRedirects": [
+      "Single.Square.Atom.ctorIdx"
+    ],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [
+      "Single.Tree.ctorIdx._impl",
+      "Single.Square.Atom.ctorIdx._impl"
+    ],
+    "redirect": [
+      "Single.Tree.ctorIdx",
+      "Single.Square.Atom.ctorIdx"
+    ],
+    "partialFlag": [
+      "Single.Tree.leaves._unsafe_rec",
+      "Single.Tree.trace._unsafe_rec",
+      "Single.Circuit.expand._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

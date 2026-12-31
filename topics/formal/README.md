@@ -60,3 +60,7 @@ python -B -X utf8 tools/replay.py --src topics/formal/shannon BundleShannon
 | BundlePipeline | [输入](verification/BundlePipeline.sources.json) | [结果](verification/BundlePipeline.environment.json) |
 | BundleExcess | [输入](verification/BundleExcess.sources.json) | [结果](verification/BundleExcess.environment.json) |
 | BundleSeven | [输入](verification/BundleSeven.sources.json) | [结果](verification/BundleSeven.environment.json) |
+| BundleFlow | [输入](verification/BundleFlow.sources.json) | [结果](verification/BundleFlow.environment.json) |
+| BundleScm | [输入](verification/BundleScm.sources.json) | [结果](verification/BundleScm.environment.json) |
+| BundleFanin | [输入](verification/BundleFanin.sources.json) | [结果](verification/BundleFanin.environment.json) |
+| BundleFixed | [输入](verification/BundleFixed.sources.json) | [结果](verification/BundleFixed.environment.json) |

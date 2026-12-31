@@ -1,0 +1,77 @@
+{
+  "roots": [
+    "BundleFanin"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 122,
+  "declarations": 2830,
+  "kinds": {
+    "theorem": 2074,
+    "def": 647,
+    "rec": 34,
+    "inductive": 34,
+    "ctor": 41
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "closureSize": 7117,
+    "partial": [],
+    "projectRedirects": [],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [],
+    "redirect": [],
+    "partialFlag": [
+      "FanIn.Sample.samples._unsafe_rec",
+      "FanIn.Sample.smooth._unsafe_rec",
+      "FanIn.Sample.sums._unsafe_rec",
+      "FanIn.Sample.records._unsafe_rec",
+      "FanIn.Sample.factor._unsafe_rec",
+      "FanIn.Sample.allRecords._unsafe_rec",
+      "FanIn.Sample.evaluate._unsafe_rec",
+      "FanIn.Sample.weight._unsafe_rec",
+      "FanIn.Sample.event._unsafe_rec",
+      "FanIn.Sample.legal._unsafe_rec",
+      "FanIn.Sample.uses._unsafe_rec",
+      "FanIn.Sample.produced._unsafe_rec",
+      "_private.FsDigit.0.FanIn.Star.search._unsafe_rec",
+      "FanIn.Star.lastValue._unsafe_rec",
+      "FanIn.Star.entries._unsafe_rec",
+      "FanIn.Mixed.run._unsafe_rec",
+      "FanIn.Mixed.Ordered._unsafe_rec",
+      "FanIn.Mixed.pattern._unsafe_rec",
+      "FanIn.Mixed.Harvest._unsafe_rec",
+      "FanIn.Mixed.target._unsafe_rec",
+      "FanIn.Mixed.Recovered._unsafe_rec",
+      "FanIn.Mixed.Grid._unsafe_rec",
+      "FanIn.Mixed.Packed._unsafe_rec",
+      "FanIn.Mixed.strip._unsafe_rec",
+      "FanIn.Mixed.weight._unsafe_rec",
+      "FanIn.Mixed.Matches._unsafe_rec",
+      "FanIn.Mixed.seedTime._unsafe_rec",
+      "FanIn.Mixed.Scheduled._unsafe_rec",
+      "FanIn.Star.Seen._unsafe_rec",
+      "FanIn.Star.Display._unsafe_rec",
+      "FanIn.Star.powers._unsafe_rec",
+      "FanIn.Star.interpret._unsafe_rec",
+      "FanIn.Binary.Q.sum._unsafe_rec",
+      "FanIn.Binary.Q.pow._unsafe_rec",
+      "FanIn.Binary.Q.prod._unsafe_rec",
+      "FanIn.Binary.weightedLevelSum._unsafe_rec",
+      "FanIn.Binary.blocksSum._unsafe_rec",
+      "FanIn.Binary.planOK._unsafe_rec",
+      "FanIn.Binary.quadGeomSum._unsafe_rec",
+      "FanIn.Binary.blocksWidth._unsafe_rec",
+      "FanIn.Separation.orders._unsafe_rec",
+      "FanIn.Separation.packet._unsafe_rec",
+      "FanIn.Separation.place._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

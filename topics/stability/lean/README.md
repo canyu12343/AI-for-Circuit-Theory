@@ -2,7 +2,24 @@
 
 [审阅入口](QfReview.lean) · [专题页](../README.md) · [统一周期的中文证明](../papers/uniform-period.md) · [三阶分支的中文证明](../papers/order-three.md)
 
-## 请先看结论的类型
+## 四辅助分界的完整形式化证明
+
+[QfDichotomy](QfDichotomy.lean) 是当前主入口。它从 [Gap.Circuit](Circuit.lean) 上的最小门数出发，不依赖具体实例的枚举结果。[中文手证](../papers/projection-zh.md) 逐步说明对应关系。
+
+| 定理名 | 结论 |
+|---|---|
+| `Breakpoint.transfer_minimum` | 源端超过 $W_k$，实际辅助门数不超过 $k\le4$。当 $k\le3$ 或两端同奇偶时，有效目的端的最优值不增 |
+| `Breakpoint.clipped_three` | 两端超过 $W_3$，$\min(\mu,4)$ 相同 |
+| `Breakpoint.clipped_four` | 两端超过 $W_4$ 且同奇偶，$\min(\mu,5)$ 相同 |
+| `Breakpoint.exact_alternation` | 给定一次跨过四辅助预算的观测且便宜端超过门槛，可推出以后所有有效参数严格按奇偶交替取 4、5。未假定哪个奇偶类便宜 |
+
+`Valid` 和 `demand` 的定义见 [QfPeriod](QfPeriod.lean)。[QfMinimum](QfMinimum.lean) 证明了最小值存在且等于目标数加上 `extra`，包括目标表为空的情况。[QfFour](QfFour.lean) 处理偶数位移。证明所需的同余条件、宽度条件和出口形状均由源端的实际电路导出。
+
+四辅助分界不使用三阶循环方程分类。两个自配门之后的联合出口可以交换乘子顺序，见 [CyclicNorm](CyclicNorm.lean) 中的 `norm_compress`。它与[出口复用](QfJoint.lean)和[按序续算](QfBypass.lean)共同处理有多个齐次后继的情况。第 4 行是“**如果**观察到跨界”的定理，具体跨界实例的有限排除单列于下。
+
+复算入口为 `python -B -X utf8 tools/replay.py QfDichotomy`，本版 50 个依赖模块已从源码逐个构建并通过 `leanchecker --fresh`。[源码清单](../verification/QfDichotomy.sources.json) · [依赖审计](../verification/QfDichotomy.environment.json) · [模块统计](../verification/QfDichotomy.counts.json)
+
+## 其他入口与局部引理
 
 | 命题 | 模块和定理 | 复核界限 |
 |---|---|---|
@@ -11,13 +28,13 @@
 | 有理直线程序与奇数电路的成本 | [DyadicRun](DyadicRun.lean)、[DyadicEquivalence](DyadicEquivalence.lean) | 处理变号、负移位、零和重复项 |
 | 三阶循环恒等式 | [RootThree](RootThree.lean)、[RatThirdFinal](RatThirdFinal.lean) | 后者允许任意非零有理系数。没有写成实系数 Lean 定理 |
 | 三阶出口必丢失一分量 | [CyclicRigidity](CyclicRigidity.lean)、[RatThirdExit](RatThirdExit.lean) | 假设已满足题中给定的连接方式及分次条件 |
-| 分量收费和支撑分类 | [QfSupport](QfSupport.lean)、[QfSupRotation](QfSupRotation.lean) | 局部引理。从任意程序推到全部分类情形的桥梁仍需数学证明 |
+| 分量收费和支撑分类 | [QfSupport](QfSupport.lean)、[QfSupRotation](QfSupRotation.lean) | 局部引理。现行主证明只需其中的支撑计数，其他分类可供查阅 |
 | 七个目标的上界 | [McExact](McExact.lean) 中的 `ParitySeven.witness` | 对 $N\ge 2$ 有实际构造 |
 | 七个目标的精确值 | 同页 `lower`、`exactCost` 和 `alternating` | **有条件**，显式要求 `NoShorter`。它排除从免费目标库出发、移位无界的更短程序。外部有限域排除和数学归约见[复算目录](../compute/README.md) |
 
 ## 三辅助与四辅助的转移
 
-[QfTransfer](QfTransfer.lean) 已将三个辅助的稳定性接到实际电路。查看 `Breakpoint.Project.three`、`stable`、`four_loss` 和 `obstruction`。任一有效目的参数都允许负位移。预算为 4 时，这一入口保证至多多用一门，尚未单独证明同奇偶不增。
+[QfTransfer](QfTransfer.lean) 已将三个辅助的稳定性接到实际电路。查看 `Breakpoint.Project.three`、`stable`、`four_loss` 和 `obstruction`。任一有效目的参数都允许负位移。预算为 4 时，这一入口保证至多多用一门，更强的同奇偶结论见上方的 `QfDichotomy`。
 
 [QfGrade](QfGrade.lean) 逐个系数处理分次。[QfProject](QfProject.lean) 处理免费复用和零。[QfLast](QfLast.lean) 处理最后一个混合节点，特别包括两个输入相同的门。[QfCharge](QfCharge.lean) 把分摊的成本计入完整的有理电路。
 
@@ -55,11 +72,11 @@
 环境为 Python 3.10 以上、Lean 4.36.0 及其自带的 `leanchecker`，无需 Mathlib。先确认 `lean --version` 与之相符，再在仓库根目录运行
 
 ```sh
-python -B -X utf8 tools/replay.py QfReview
+python -B -X utf8 tools/replay.py QfDichotomy
 ```
 
-可以把 `QfReview` 换成 `QfPeriod` 或 `RatThirdExit` 只验一个分支。检查器按导入关系在新目录编译，开启 `-DwarningAsError=true`，执行 `leanchecker --fresh`，再从所有本地定理遍历实际逻辑依赖。结束时保留 `.local/audit/` 下的输入哈希与环境摘要，删除刚生成的临时编译缓存。只看导入关系可加 `--index-only`，这个选项不做内核验证。
+可以把 `QfDichotomy` 换成 `QfReview`、 `QfPeriod` 或 `RatThirdExit` 只验一个分支。检查器按导入关系在新目录编译，开启 `-DwarningAsError=true`，执行 `leanchecker --fresh`，再从所有本地定理遍历实际逻辑依赖。结束时保留 `.local/audit/` 下的输入哈希与环境摘要，删除刚生成的临时编译缓存。只看导入关系可加 `--index-only`，这个选项不做内核验证。
 
-[本版源码清单](../verification/QfReview.sources.json) · [依赖检查摘要](../verification/QfReview.environment.json) · [按模块统计](../verification/QfReview.counts.json)
+[较早的 QfReview 源码清单](../verification/QfReview.sources.json) · [依赖检查摘要](../verification/QfReview.environment.json) · [按模块统计](../verification/QfReview.counts.json)
 
 核对摘要时看 `graph` 字段。允许的逻辑公理仅为 `propext`、`Classical.choice`、`Quot.sound`。Lean 生成的编译器递归辅助项会出现在 `flags.partialFlag`，应检查这些项是否进入定理的逻辑依赖。原命题是否与这些对象相符仍需审阅者对照定理陈述。

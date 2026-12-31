@@ -1,0 +1,56 @@
+{
+  "roots": [
+    "BundleFixed"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 226,
+  "declarations": 5816,
+  "kinds": {
+    "theorem": 4352,
+    "def": 1189,
+    "ctor": 113,
+    "rec": 81,
+    "inductive": 81
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "closureSize": 10359,
+    "partial": [],
+    "projectRedirects": [
+      "Fixed.Probes.Tree.ctorIdx",
+      "Fixed.Four.Power.Label.ctorIdx",
+      "Fixed.Tri.Sweep.Ledger.Tag.ctorIdx"
+    ],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [
+      "Fixed.Four.Power.Label.ctorIdx._impl",
+      "Fixed.Probes.Tree.ctorIdx._impl",
+      "Fixed.Tri.Sweep.Ledger.Tag.ctorIdx._impl"
+    ],
+    "redirect": [
+      "Fixed.Four.Power.Label.ctorIdx",
+      "Fixed.Probes.Tree.ctorIdx",
+      "Fixed.Tri.Sweep.Ledger.Tag.ctorIdx"
+    ],
+    "partialFlag": [
+      "Fixed.Probes.Tree.leaves._unsafe_rec",
+      "Fixed.Probes.Tree.built._unsafe_rec",
+      "Fixed.Probes.Tree.uses._unsafe_rec",
+      "Fixed.Low.Full._unsafe_rec",
+      "Fixed.Two.q._unsafe_rec",
+      "Fixed.Two.top._unsafe_rec",
+      "Fixed.Build.level._unsafe_rec",
+      "Fixed.Tri.optimal._unsafe_rec",
+      "Fixed.Probes.Tree.limited._unsafe_rec",
+      "Fixed.Probes.Tree.ordinary._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

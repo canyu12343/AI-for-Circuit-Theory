@@ -1,0 +1,28 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "BundleFlow"
+  ],
+  "fresh": true,
+  "modules": {
+    "AgFlowRouting": {
+      "sha256": "1e357d65609fbb3bd7a660bd5938c5bc83ac06ed2e5090247191efc5c969c7f2",
+      "deps": [],
+      "key": "155b231b4e5d499966c3ab896bbb63547ec0bd151d888a31399d5b946dfdee2b"
+    },
+    "AgFlowReview": {
+      "sha256": "302e047c108f1bd447d3298909753c5ce4ba2ada014583e2852cc24b8b8a2491",
+      "deps": [
+        "AgFlowRouting"
+      ],
+      "key": "db10d5a375525d4371d4d54299c313e45976404bfc7779d7c37deb42ec8f0ca4"
+    },
+    "BundleFlow": {
+      "sha256": "38ee46c38552ce7030e51655a4ff0c53a3d9af382c8cfe6a2fff74ce3d675fbf",
+      "deps": [
+        "AgFlowReview"
+      ],
+      "key": "5e19227e095dab455211bac7594bf708da42990eca3cc45b9b33a2315d50dae9"
+    }
+  }
+}

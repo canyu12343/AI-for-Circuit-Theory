@@ -11,6 +11,8 @@
 
 ## 当前可复算材料
 
+- [四辅助分界](../topics/stability/lean/QfDichotomy.lean) 已由 50 个模块在公开副本从空构建并重放。重点看[实际逻辑依赖](../topics/stability/verification/QfDichotomy.environment.json)和完整定理类型。
+- [历史九个源码组](../topics/formal/README.md) 的合并入口均从公开源码重建并重放。这里的通过只表示提交的 Lean 命题通过内核，不把未完成的课题算成闭环。
 - [七目标有限域检查](../topics/stability/compute/README.md) 含 Python 驱动和两个 C++ 实现。构造和计算下界的责任分开记录。
 - 早期专题的 PDF 及中文导读按研究模型归档。历史材料中提到的模块总数、日志和压缩包摘要对应当时的完整本地复算包，不代表每一项已在当前仓库内重新执行。目录内公开的证据才可直接用本仓库复算。
 - 检查器的正对照应找到确实存在的电路。哈希用来识别文件版本，不能代替内容正确性证明。
