@@ -44,4 +44,4 @@
 
 现有研究中，Cantaloube 等的 [CP 2026 论文](https://drops.dagstuhl.de/storage/00lipics/lipics-vol379-cp2026/html/LIPIcs.CP.2026.11/LIPIcs.CP.2026.11.html) 第 3.1 节给出了实用域限制。本文构造检验这类限制能否获得普遍保证，不据此更改该论文的具体基准结论。与 [Fiege 等的工作](https://arxiv.org/abs/2612.02080) 的联系主要在短证据问题，仅覆盖这里的预算范围。尚未确认完整优先权，未投稿，未请外部评审。文稿和程序由 AI 辅助推导、编写与检查。
 
-复算包 的 SHA-256 为 `557cbec1be8d6a10cf2c9232ee784d9f33c31a99071700ef790a09bc043c3f53`。
+[联合复算包](evidence/A03-All-Widths.zip) 的 SHA-256 为 `557cbec1be8d6a10cf2c9232ee784d9f33c31a99071700ef790a09bc043c3f53`。

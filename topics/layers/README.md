@@ -7,3 +7,9 @@
 3. [三轮与四轮的区别](papers/Three-Round-MCM.pdf) 给出增加一层就能省掉两个门的例子，并研究达到极值的目标集合。
 
 在允许的层数内，求出一个最优解与枚举全部最优解有不同的位宽需求。不能混用这两个量词。各篇的有限计算和手证范围请以稿内声明为准。
+
+## 复算包
+
+[两层](evidence/Two-Layer-MCM-evidence-r2.zip) · [三层搜索域](evidence/Three-Layer-Search-evidence.zip) · [三轮差距](evidence/Three-Round-MCM-evidence.zip)
+
+各版本自带文稿、源码和校验清单。三层搜索域的两个历史生成脚本含 Windows 磁盘可用空间检查，异平台复算前应阅读该包 README。
