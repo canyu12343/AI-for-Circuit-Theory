@@ -1,0 +1,65 @@
+=== six_check.py ===
+bounded mass max degree 1000400050002 distinct exponent vectors 17
+degree two max degree 2 distinct exponent vectors 17
+Targets 6 formal masses [2, 2, 3, 4, 4, 20]
+Support size of N 14 mass 20
+Jacobian minor rank 5 relation M_ab + M_bd - M_cd = 0
+Both upper circuits and all assertions passed.
+=== determinant_check.py ===
+g   all           used_no_common both_ge3      first_ge3     survivors
+1      3/     4      3/     4      0/     0      0/     0      0/     0
+2     18/    36      6/    16      0/     0      0/     0      0/     0
+3    180/   576     33/   144      0/     0      0/     0      0/     0
+4   2700/ 14400    267/  1968      0/     0      0/     0      0/     0
+5  56700/518400   2904/ 37008    276/  4776     45/   672      0/     0
+Unordered/ordered port counts. All assertions passed.
+=== six_projection.py ===
+specialization (0, 0, 0, 1) 1 limit 4 states 22282 solutions 1
+specialization (0, 0, 0, 1) -1 limit 4 states 22282 solutions 1
+specialization (0, 0, 1, -1) 1 limit 5 states 17940 solutions 0
+specialization (0, 0, 1, -1) -1 limit 5 states 17940 solutions 0
+specialization (0, 1, 0, 0) 1 limit 4 states 21576 solutions 1
+specialization (0, 1, 0, 0) -1 limit 4 states 21576 solutions 1
+specialization (1, -1, 0, 0) 1 limit 5 states 19038 solutions 0
+specialization (1, -1, 0, 0) -1 limit 5 states 19038 solutions 0
+candidate directions 257
+minimum number of translates [(2, 2), (4, 5), (5, 19), (6, 64), (7, 147), (8, 20)]
+additional support-search states [('bd', 1667), ('minimum five', 43549), ('minimum four', 7891)]
+All projection assertions passed.
+=== six_topology.py ===
+gates 1 useful diagrams with no common gate and >=8 leaves 0
+gates 2 useful diagrams with no common gate and >=8 leaves 0
+gates 3 useful diagrams with no common gate and >=8 leaves 0
+gates 4 useful diagrams with no common gate and >=8 leaves 4
+  eight 2
+     (2, 3, 3) 2
+  short 2
+     (1, 4, 4) 2
+gates 5 useful diagrams with no common gate and >=8 leaves 161
+  eight 52
+     (1, 1, 2, 2, 2) 11
+     (1, 1, 3, 3) 32
+     (2, 2, 2, 2) 9
+  eight after pairing 6
+     (2, 6, 6) 2
+     (3, 5, 5) 2
+     (4, 5, 5) 2
+  remaining 35
+     (1, 3, 3, 3) 5
+     (1, 4, 4) 16
+     (2, 4, 4) 9
+     (3, 4, 4) 5
+  short 66
+     (1, 1, 4, 4) 11
+     (1, 2, 2, 2, 2) 4
+     (1, 2, 3, 3) 13
+     (1, 2, 4, 4) 4
+     (1, 4, 4, 4) 2
+     (1, 5, 5) 13
+     (1, 6, 6) 7
+     (2, 2, 3, 3) 6
+     (2, 3, 3, 3) 2
+     (2, 5, 5) 4
+  two directions 2
+     (1, 8, 8) 2
+All topology assertions passed.

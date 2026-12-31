@@ -1,0 +1,61 @@
+
+example 3 k=11 T=6386779376560129 singles=489 pairs=112851  pair classes 926 triple classes 133161
+row 5.1
+row 5.2 60 classes
+row 5.3 60 classes
+row 5.4
+row 5.5 60 classes
+row 5.6 3600 classes
+row 5.7 2188 classes
+row 5.8 6841 classes  variables  singles  1*2^11 1*2^77 2*2^107 1*2^13 residue hit
+row 5.9 6841 classes
+row 5.10 2188 classes
+row 5.11 1736 classes
+row 5.12 6841 classes
+row 5.13 3541 classes
+row 5.14 1736 classes
+row 5.15 2188 classes
+row 5.16 3541 classes
+row 5.17 3541 classes
+row 5.18 1736 classes
+row 5.19 57628 classes
+row 5.20 376911 classes
+row 5.21 376911 classes
+row 5.22 175596 classes
+row 5.23 266324 classes positive 68721573891 17180393473  1*2^38 1*2^73 0*2^86 residue hit
+row 5.24 175596 classes
+row 5.25 377970 classes
+row 5.26 125609 classes
+row 5.27 814143 classes
+row 5.28 211171 classes
+row 5.29 399759 classes
+row 5.30 33928 classes
+row 5.31 57628 classes
+row 5.32 129093 classes
+row 5.33 131221 classes
+row 5.34 175596 classes
+row 5.35 403594 classes
+row 5.36 125609 classes
+row 5.37 102425 classes
+row 5.38 104101 classes
+row 5.39 33928 classes
+row 5.40 9691375 assignments
+row 5.41 56295009 assignments
+row 5.42 111674652 assignments
+row 5.43 37835128 assignments
+row 5.44 111674652 assignments
+row 5.45 37835128 assignments
+row 5.46 111674652 assignments
+row 5.47 56295009 assignments
+row 5.48 111674652 assignments
+row 5.49 111674652 assignments
+row 5.50 56295009 assignments
+row 5.51 9691375 assignments
+32543 distinct pending four-term orbits
+remaining formulas 2 8 23
+
+example 3 k=17 T=213920157664889473 singles=489 pairs=112851  pair classes 926 triple classes 133133
+row 5.8 6841 classes
+row 5.23 266324 classes
+1 distinct pending four-term orbits
+remaining formulas 0

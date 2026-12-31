@@ -1,0 +1,110 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "BundleSeven"
+  ],
+  "fresh": true,
+  "modules": {
+    "Valuations": {
+      "sha256": "d1be99653051105bdc3daf85ffa7e1502acfd821d04798e6a41d44e6b80e5a11",
+      "deps": [
+        "Std"
+      ],
+      "key": "685c2367e7027490d8961142d28d944b6891cbc4210521cbc4b02cc5301788f5"
+    },
+    "Factor": {
+      "sha256": "e9d4552607bc28a567575d3f0e9f6bb4f852ce18f6f41ae5880f3b05f92ebeee",
+      "deps": [
+        "Valuations"
+      ],
+      "key": "3685a59a0b0abd6bc9fb3e588c107ed56a0c8df515c2a49c415fce41b24c05f4"
+    },
+    "AdditiveCover": {
+      "sha256": "325963fb9c0e7125a6eb384ad6a6a883ff4cb577f5d8b177cb46a06c315a5491",
+      "deps": [
+        "Factor"
+      ],
+      "key": "ba3317084ba978e442e195998dc28dbbf4daf5900571214d0a4726c0f1a0361e"
+    },
+    "Mixed": {
+      "sha256": "6ba3d326de552d323c8dc720b5fb86d1702f8da5e68e17ab856a6c7e3696fd4d",
+      "deps": [
+        "AdditiveCover"
+      ],
+      "key": "4f9306c4cdac29ca748d2567f66e45dc1f7b99aa537e8ddcf7f1424edc0e43a3"
+    },
+    "LinearGap": {
+      "sha256": "7f6b67d20279af7f6f13dbb45b1cc8c0a4a3336208d4ffe16066a63a6232f3ac",
+      "deps": [
+        "Mixed"
+      ],
+      "key": "7ce61674e744fb680e69469b7572d4ee12553bd5c57fceee0b35f1f7b175eabd"
+    },
+    "Circuit": {
+      "sha256": "10362d6cf1933d33fc2c30d860858ea3299135b3cd11e557b6c759ef5b217108",
+      "deps": [
+        "LinearGap"
+      ],
+      "key": "706e426b71b76230e6c9380c41c068ddf6c95aafd679380148dd691d1dfc7f4b"
+    },
+    "AgSevenAbstract": {
+      "sha256": "9d5db47a225bf998cb7c52b40b7e66f912c27438826cca807e2c9735df7d5ad8",
+      "deps": [
+        "Circuit"
+      ],
+      "key": "3bdbd2d5477cb9902768b0953f6e3afec6f770598bf7226f1863592c421b03a2"
+    },
+    "Cap": {
+      "sha256": "0d72f41943ae9f2e3c16952f36ce2cdea7daf7cbdcb6023913de47a328bc17fe",
+      "deps": [
+        "Circuit"
+      ],
+      "key": "b1fd46c5cbdf504758236714ca6d3538c202fbf3832aa7103a13de663c769f3a"
+    },
+    "RefCore": {
+      "sha256": "48c179b06c01a2d68990eaf11939b4703c861718b40f71c2f8b9f3c585c6b534",
+      "deps": [
+        "Cap"
+      ],
+      "key": "a1021e56370e81a69cc818dac3b800ca91e09c964529ee3173bba1d71b773056"
+    },
+    "RxGraph": {
+      "sha256": "fd2ac7007dc015b2404083380d04f6a6a8d9240534be9a07ee5e8538200c849e",
+      "deps": [
+        "RefCore"
+      ],
+      "key": "9dffafae6f9f6330930367cdc45e3f63f63883ba95009a8b6a4507a9c32e32a0"
+    },
+    "AgSevenLegal": {
+      "sha256": "0f46b403f78978d4f68a5699df4cd968904f0d9492b8f5f43fdebd64290531f8",
+      "deps": [
+        "AgSevenAbstract",
+        "RxGraph"
+      ],
+      "key": "1d4d77a743ff129a246430454d075bacb7c1600c8d7a5315bffd7aafafd4fe3a"
+    },
+    "AgSevenGate": {
+      "sha256": "12d592b08149a3fe35cfe41f9d6d12f90948c45b381252dc0c40cc52a4a084d9",
+      "deps": [
+        "AgSevenLegal"
+      ],
+      "key": "45bc1eaad85e20425f64add5328d55f2490795e39a15870ac5b8e783c5a5143f"
+    },
+    "AgSevenReview": {
+      "sha256": "7439614339050504abb4b2a716c38ff2588cb7a40cf9abc11cd4b49f03fe2742",
+      "deps": [
+        "AgSevenAbstract",
+        "AgSevenLegal",
+        "AgSevenGate"
+      ],
+      "key": "beba8555c3c9a38cb38da852a018f2774c93b20c7c69826fde3c1778198c2a15"
+    },
+    "BundleSeven": {
+      "sha256": "53383a4d05e3bbbcc1a4aad1b10706db99a674409a41b51fd2ac24c63d81a651",
+      "deps": [
+        "AgSevenReview"
+      ],
+      "key": "6659eef5aaf19be559f085a52241b1831d4f8a7160c48eaff0468bd8577dc806"
+    }
+  }
+}

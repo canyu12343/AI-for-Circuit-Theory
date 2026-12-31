@@ -1,0 +1,21 @@
+grid_all
+sign cases 120560, nodes 11261148, matched terminals 6440, records reached 5040/5040
+max gap 18, largest branching cache 6483, largest lattice entry 96
+triple_all
+sign cases 41168, nodes 8034638, matched terminals 1760, records reached 1440/1440
+max gap 17, largest branching cache 15515, largest lattice entry 33
+odd1
+sign cases 156, nodes 6304, matched terminals 0, records reached 0/0
+max gap 7, largest branching cache 36, largest lattice entry 6
+odd34
+sign cases 4610, nodes 254862, matched terminals 1484, records reached 848/848
+max gap 11, largest branching cache 2532, largest lattice entry 15
+odd6
+sign cases 3826, nodes 110398, matched terminals 44, records reached 32/32
+max gap 10, largest branching cache 261, largest lattice entry 15
+cubic_grid
+sign cases 107373, nodes 60323112, matched terminals 62352, records reached 14352/14352
+max gap 26, largest branching cache 27413, largest lattice entry 325
+cubic_triple
+sign cases 14301, nodes 21396208, matched terminals 4318, records reached 982/982
+max gap 19, largest branching cache 21973, largest lattice entry 170

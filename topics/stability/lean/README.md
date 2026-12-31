@@ -15,7 +15,28 @@
 | 七个目标的上界 | [McExact](McExact.lean) 中的 `ParitySeven.witness` | 对 $N\ge 2$ 有实际构造 |
 | 七个目标的精确值 | 同页 `lower`、`exactCost` 和 `alternating` | **有条件**，显式要求 `NoShorter`。它排除从免费目标库出发、移位无界的更短程序。外部有限域排除和数学归约见[复算目录](../compute/README.md) |
 
-## 七目标下界的有限版本
+## 三辅助与四辅助的转移
+
+[QfTransfer](QfTransfer.lean) 已将三个辅助的稳定性接到实际电路。查看 `Breakpoint.Project.three`、`stable`、`four_loss` 和 `obstruction`。任一有效目的参数都允许负位移。预算为 4 时，这一入口保证至多多用一门，尚未单独证明同奇偶不增。
+
+[QfGrade](QfGrade.lean) 逐个系数处理分次。[QfProject](QfProject.lean) 处理免费复用和零。[QfLast](QfLast.lean) 处理最后一个混合节点，特别包括两个输入相同的门。[QfCharge](QfCharge.lean) 把分摊的成本计入完整的有理电路。
+
+复算入口为 `python -B -X utf8 tools/replay.py QfTransfer`。[源码清单](../verification/QfTransfer.sources.json) · [审计摘要](../verification/QfTransfer.environment.json)
+
+## 四目标与七目标的加强归约
+
+[QfCuts](QfCuts.lean) 收入两份更短的有限前提。以下两项均为**有条件的精确成本**。给定的数字是充分门槛。
+
+| 实例 | 形式化命题 | 成本与仍需复查的输入 |
+|---|---|---|
+| 原七目标 | [FsCompact](FsCompact.lean) 中的 `compact_exact` | 偶 $N>335$ 用 11 门，奇 $N>1512$ 用 12 门。只需对 $p=43$ 排除 4 门和 5 门两个预算 |
+| 四目标四次第一例 | [FsTrim](FsTrim.lean) 中的 `exact_from_trimmed` | 偶 $N>559$ 用 8 门，奇 $N>2160$ 用 9 门。需在 $(2^{61}+1)/3$ 下排除两个有限逆向搜索 |
+
+[FsTinyMinor](FsTinyMinor.lean) 证明了所用非零分母绝对值至多 48 且不被 43 整除。[FsQuarticUpper](FsQuarticUpper.lean) 给出四目标的无条件上界。[FsTrim](FsTrim.lean) 将逆向搜索直接写成具体整数，不含“所有移位下都找不到”的无限前提。有限排除本身及 C++ 压缩算法与递归的对应仍要另查。这里的“七目标”始终指最早的 58 次目标表。
+
+复算入口为 `python -B -X utf8 tools/replay.py QfCuts`。[源码清单](../verification/QfCuts.sources.json) · [审计摘要](../verification/QfCuts.environment.json)
+
+## 七目标下界的前一版归约
 
 [FsSharp.seven_finite](FsSharp.lean) 将同一七目标的代价结论归约到三个显式的有限前提。此处用统一阈值 $N>26880$，分开时偶数只需 $N>2304$。原始数学稿的较低门槛使用了额外论证。
 

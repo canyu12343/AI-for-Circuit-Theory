@@ -1,0 +1,3 @@
+type 0 degrees, partitions, mod9, sign choices [112283, 76841, 24308, 264017]
+type 1 degrees, partitions, mod9, sign choices [35569, 28561, 3175, 57025]
+All degree tuples, masks, partitions and mod-9 sign sets matched.

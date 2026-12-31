@@ -1,0 +1,16 @@
+k=8 T=102812421456740638 R=489 P=111875  pair classes 918 triple classes 129445
+row 4.1 excluded 0.023 CPU seconds
+row 4.2 60 classes  excluded 16.412 CPU seconds
+row 4.3 60 classes  excluded 16.845 CPU seconds
+row 4.4 60 classes  excluded 16.758 CPU seconds
+row 4.5 2188 classes  excluded 0.016 CPU seconds
+row 4.6 6841 classes  excluded 0.023 CPU seconds
+row 4.7 1736 classes  excluded 0.013 CPU seconds
+row 4.8 2188 classes  excluded 0.007 CPU seconds
+row 4.9 3541 classes  excluded 0.016 CPU seconds
+row 4.10 1736 classes  excluded 0.006 CPU seconds
+row 4.11 310124 assignments  excluded 0.003 CPU seconds
+row 4.12 915366 assignments  excluded 0.005 CPU seconds
+row 4.13 915366 assignments  excluded 0.006 CPU seconds
+row 4.14 310124 assignments  excluded 0.002 CPU seconds
+Passed 0 classes.

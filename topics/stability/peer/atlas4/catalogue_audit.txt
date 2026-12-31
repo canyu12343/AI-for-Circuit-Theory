@@ -1,0 +1,6 @@
+catalogue_grid
+sign cases 264093, nodes 68134104, matched terminals 94190, records reached 22143/22143
+max gap 26, largest branching cache 27413, largest lattice entry 546
+catalogue_triple
+sign cases 59666, nodes 25146706, matched terminals 4725, records reached 1133/1133
+max gap 19, largest branching cache 21973, largest lattice entry 170

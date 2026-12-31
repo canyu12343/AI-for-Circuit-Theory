@@ -1,0 +1,190 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "QfTransfer"
+  ],
+  "fresh": true,
+  "modules": {
+    "QfCarry": {
+      "sha256": "c853cce6aad352e099f2e7e35eda05a4cb0ec9d90f2c40f9deeb7c9997d934ba",
+      "deps": [
+        "Std"
+      ],
+      "key": "cde5006fabde1434626094a6fc92d3301d858d7c29efa83c6676a8caaadc696f"
+    },
+    "QfMinor": {
+      "sha256": "922229fdecbe874cb2f5efaf3dd487d1658ad9d0d3b4879cd6f54c315836cc29",
+      "deps": [
+        "Std"
+      ],
+      "key": "8512b5a3063d81d100973e295eae57bb9a6b321f11e486b027a5aaba75ad8181"
+    },
+    "QfPrivate": {
+      "sha256": "bbe80f3de9366d3d9a2576dc9b35c74fa8f76f6ad9ce9863fd930f5b4467f0a4",
+      "deps": [
+        "QfMinor"
+      ],
+      "key": "1aaad382cb709e5096cfae1df3a3bdb2cf853e93f42abf4523a724874e147c57"
+    },
+    "RootArithmetic": {
+      "sha256": "443b838f37356781e824c3bdbff1f3e89f7d5a943de1decbbd463743db1e0f71",
+      "deps": [
+        "Init"
+      ],
+      "key": "450a8c86ad789e9a943b85497d4281688cc629c1c66f87372f79d98b2477a096"
+    },
+    "RootForms": {
+      "sha256": "2039a44ce947ea00c5832a6cb1d94ed82482116245dc2c00cdb2bbd12bd98309",
+      "deps": [
+        "RootArithmetic"
+      ],
+      "key": "69454a70ada8a25b21edfdb86063fe3cd05787a515a92f33b7660db6b0af384e"
+    },
+    "QfSlots": {
+      "sha256": "47471916c197c0d0d0dde73321046a015cec84d81f59056fa66888c0e3b6689b",
+      "deps": [
+        "QfCarry",
+        "QfPrivate",
+        "RootForms"
+      ],
+      "key": "4af11bc61887966f7543d9dae8e65dbfd70bd69e966b0a1c0b36e7a4d6304549"
+    },
+    "QfExpand": {
+      "sha256": "58f2132f0e6841ef40c00e3a9e26a78914ac90bd37674e76ec94e3ee6f0b413c",
+      "deps": [
+        "QfSlots"
+      ],
+      "key": "61fde44732a5838e3bd650ea0a4efae3f5c95d362fde6701eede63fbe837be21"
+    },
+    "Valuations": {
+      "sha256": "d1be99653051105bdc3daf85ffa7e1502acfd821d04798e6a41d44e6b80e5a11",
+      "deps": [
+        "Std"
+      ],
+      "key": "685c2367e7027490d8961142d28d944b6891cbc4210521cbc4b02cc5301788f5"
+    },
+    "Factor": {
+      "sha256": "e9d4552607bc28a567575d3f0e9f6bb4f852ce18f6f41ae5880f3b05f92ebeee",
+      "deps": [
+        "Valuations"
+      ],
+      "key": "3685a59a0b0abd6bc9fb3e588c107ed56a0c8df515c2a49c415fce41b24c05f4"
+    },
+    "AdditiveCover": {
+      "sha256": "325963fb9c0e7125a6eb384ad6a6a883ff4cb577f5d8b177cb46a06c315a5491",
+      "deps": [
+        "Factor"
+      ],
+      "key": "ba3317084ba978e442e195998dc28dbbf4daf5900571214d0a4726c0f1a0361e"
+    },
+    "Mixed": {
+      "sha256": "6ba3d326de552d323c8dc720b5fb86d1702f8da5e68e17ab856a6c7e3696fd4d",
+      "deps": [
+        "AdditiveCover"
+      ],
+      "key": "4f9306c4cdac29ca748d2567f66e45dc1f7b99aa537e8ddcf7f1424edc0e43a3"
+    },
+    "LinearGap": {
+      "sha256": "7f6b67d20279af7f6f13dbb45b1cc8c0a4a3336208d4ffe16066a63a6232f3ac",
+      "deps": [
+        "Mixed"
+      ],
+      "key": "7ce61674e744fb680e69469b7572d4ee12553bd5c57fceee0b35f1f7b175eabd"
+    },
+    "Circuit": {
+      "sha256": "10362d6cf1933d33fc2c30d860858ea3299135b3cd11e557b6c759ef5b217108",
+      "deps": [
+        "LinearGap"
+      ],
+      "key": "706e426b71b76230e6c9380c41c068ddf6c95aafd679380148dd691d1dfc7f4b"
+    },
+    "McFree": {
+      "sha256": "0f097ae579755814c7ca6de9e9a95062983311337ea2bbb0aaee38d7b5ee56c9",
+      "deps": [
+        "Circuit"
+      ],
+      "key": "95d98aa8dda4d1c9788e5679f14874023978b04bbe62435f7f2f703d825059fa"
+    },
+    "QfLift": {
+      "sha256": "d22b5b5a9c806352f8259d28fe4c4d17b6cdcce10760e8d43af6c3aa8acc8d55",
+      "deps": [
+        "QfExpand",
+        "McFree"
+      ],
+      "key": "c776cf56dced9b4040cb8a8e0366c283569de8f9230a474e9075e0be563b89d2"
+    },
+    "DyadicClasses": {
+      "sha256": "07a8335b07bbb0f0598a0dd10375c5508677137326c23c97ff9e96dfc7a762ec",
+      "deps": [
+        "RootArithmetic",
+        "McFree"
+      ],
+      "key": "40a723c1f40a35ff6f816858f458780f9344b70a7675c5d49600e9854b7133a9"
+    },
+    "DyadicGate": {
+      "sha256": "cd6ba2957982340baa5511dbbdd61f7a8509eb553ada63a3432003f301369bfd",
+      "deps": [
+        "DyadicClasses"
+      ],
+      "key": "6846c72325f230ccde66f6ed3077b3b75b07265732780ba1e03c74526e20a50f"
+    },
+    "DyadicRun": {
+      "sha256": "1b75c2c53c81baba5c044e661ec7dd376febe0ed77509339eedc01ca35ad5631",
+      "deps": [
+        "DyadicGate"
+      ],
+      "key": "7f636a8b3f1d24e2c9542577e7f1459ad74f07f3dd7938108d638cc77e8593ae"
+    },
+    "QfPeriod": {
+      "sha256": "03af2399b30cc77ff04e0adc820245db70b266e3c3c6d144e9901297faf300d3",
+      "deps": [
+        "QfLift",
+        "DyadicRun"
+      ],
+      "key": "8b765630f231eeb7ee294c06e2cfe0f858b098066d86c717c20a0e93519c3f92"
+    },
+    "QfSupport": {
+      "sha256": "d7b3341d59149776c198c3c99cdbaff098a48adfd6f6f815afab817deaad4bca",
+      "deps": [
+        "Std"
+      ],
+      "key": "969c0a2087b929097608d4b0bd466414bc001be830b887bd61cf52c7d8798971"
+    },
+    "QfGrade": {
+      "sha256": "34773e1eef7cea432da57601c85d708169c63ca7088bb37b13deabc380b6979f",
+      "deps": [
+        "QfPeriod",
+        "QfSupport"
+      ],
+      "key": "66ae5273b0ab76a78a25fddcedc3a97d6a2d0cd97836cb068d18f8c6f1933ad2"
+    },
+    "QfProject": {
+      "sha256": "e4ba3c15ec621687e763862058879c52cbba1006a08387c19eb485153b2e30ba",
+      "deps": [
+        "QfGrade"
+      ],
+      "key": "3179b0d207d0738c2b664946f1e995ad70d5c3f7c073faf4a978cfd1f2b22e61"
+    },
+    "QfLast": {
+      "sha256": "19678cca857ab8ec903d2f42e68849265d5a8cf211ca8ff7d449b59e873d0bf9",
+      "deps": [
+        "QfProject"
+      ],
+      "key": "3df31e8b3dcc4598bc73a473df713060134c3effdf62219062376bd3f109db72"
+    },
+    "QfCharge": {
+      "sha256": "af82857fdcb63c39e6030feba760537b65add27cc06f830db7fc151a1b1d956e",
+      "deps": [
+        "QfLast"
+      ],
+      "key": "249d5c196c7c980c4f069720f7ed8a1de8d0ac1c95a1c36a2dd102e7e1ee0608"
+    },
+    "QfTransfer": {
+      "sha256": "2abe5f5227644e03ccd1ce4d288dc14ec5ae93b3fabacf3c1cc8ba8ca8608d50",
+      "deps": [
+        "QfCharge"
+      ],
+      "key": "c1027534b87d412ad46a143b3bf402f52f71d8dd37325d856db0a1cbc7f45e9b"
+    }
+  }
+}

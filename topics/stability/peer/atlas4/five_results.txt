@@ -1,0 +1,18 @@
+=== five_check.py ===
+Formal masses [2, 4, 3, 5, 18]
+Two upper circuits, distinct labels, exponent ranges and parity verified
+Signs modulo 3, multiplicative order 52 and lifting constants verified
+=== five_small.py ===
+Testing S
+nonterminal sets 25043 solutions by length [(8, 19)]
+No compression to 4 gates
+projected singletons []
+Testing T
+nonterminal sets 2063 solutions by length [(8, 7)]
+No compression to 5 gates
+projected singletons []
+All small-support assertions passed.
+=== five_patterns.py ===
+Formula table counts [(1, 16), (2, 9), (3, 13), (4, 5), (5, 4), (6, 2), (7, 2), (8, 2), (9, 13), (10, 11), (11, 5), (12, 6), (13, 2)]
+Other diagrams [((4, 'eight'), 2), ((4, 'one unmatched'), 2), ((5, 'eight'), 52), ((5, 'one unmatched'), 19)]
+All coefficient-table assertions passed.

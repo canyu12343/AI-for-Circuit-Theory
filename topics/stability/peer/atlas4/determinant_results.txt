@@ -1,0 +1,7 @@
+g   all           used_no_common both_ge3      first_ge3     survivors
+1      3/     4      3/     4      0/     0      0/     0      0/     0
+2     18/    36      6/    16      0/     0      0/     0      0/     0
+3    180/   576     33/   144      0/     0      0/     0      0/     0
+4   2700/ 14400    267/  1968      0/     0      0/     0      0/     0
+5  56700/518400   2904/ 37008    276/  4776     45/   672      0/     0
+Unordered/ordered port counts. All assertions passed.

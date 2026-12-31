@@ -1,0 +1,16 @@
+{
+  "Valuations": 19,
+  "Factor": 35,
+  "AdditiveCover": 38,
+  "Mixed": 39,
+  "LinearGap": 21,
+  "Circuit": 31,
+  "AgSevenAbstract": 218,
+  "Cap": 23,
+  "RefCore": 84,
+  "RxGraph": 42,
+  "AgSevenLegal": 60,
+  "AgSevenGate": 55,
+  "AgSevenReview": 0,
+  "BundleSeven": 0
+}

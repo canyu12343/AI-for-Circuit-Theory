@@ -1,0 +1,66 @@
+{
+  "roots": [
+    "BundleWidth"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 222,
+  "declarations": 10136,
+  "kinds": {
+    "def": 807,
+    "theorem": 9166,
+    "rec": 49,
+    "ctor": 65,
+    "inductive": 49
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "closureSize": 13876,
+    "partial": [],
+    "projectRedirects": [
+      "Safe.Seven.Check.Tree.ctorIdx",
+      "Safe.Block.Group.ctorIdx"
+    ],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [
+      "Safe.Block.Group.ctorIdx._impl",
+      "Safe.Seven.Check.Plan.ctorIdx._impl",
+      "Safe.Seven.Check.Tree.ctorIdx._impl",
+      "Safe.Seven.Check.FiveProof.ctorIdx._impl"
+    ],
+    "redirect": [
+      "Safe.Block.Group.ctorIdx",
+      "Safe.Seven.Check.FiveProof.ctorIdx",
+      "Safe.Seven.Check.Tree.ctorIdx",
+      "Safe.Seven.Check.Plan.ctorIdx"
+    ],
+    "partialFlag": [
+      "Safe.Exp.CRT.prodGe._unsafe_rec",
+      "Safe.Exp.CRT.memSorted._unsafe_rec",
+      "Safe.Exp.CRT.allStrictSorted._unsafe_rec",
+      "Safe.Exp.CRT.isPrimeAux._unsafe_rec",
+      "Safe.Block.eval._unsafe_rec",
+      "Safe.Block.tally._unsafe_rec",
+      "Safe.Block.dot._unsafe_rec",
+      "Safe.Block.code._unsafe_rec",
+      "Safe.Dyad.offset._unsafe_rec",
+      "Safe.Seven.Check.execute._unsafe_rec",
+      "Safe.Seven.Check.instReprTree.repr._unsafe_rec",
+      "Safe.Seven.Check.zipped._unsafe_rec",
+      "Safe.Seven.Check.checkTree._unsafe_rec",
+      "Safe.Seven.Check.parallel._unsafe_rec",
+      "Safe.Seven.Mesh.carve._unsafe_rec",
+      "Safe.Exp.Even.allSubsets._unsafe_rec",
+      "Safe.Exp.Even.advanceAux._unsafe_rec",
+      "Safe.Exp.Even.retainAux._unsafe_rec",
+      "Safe.Exp.Even.oddPartAux._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

@@ -1,0 +1,15 @@
+projection 17 letters 531 pairs 135045 target +0-1+11-12+15+19+20+21-22+34+35+36+37-38-39-40-41
+type 1: 0 of 204156 feasible, 1.42 cpu s
+type 2: 0 of 601126 feasible, 4.19 cpu s
+type 3: 0 of 601126 feasible, 4.24 cpu s
+type 4: 0 of 601126 feasible, 4.16 cpu s
+type 5: 0 of 1191016 feasible, 8.29 cpu s
+type 6: 0 of 1191016 feasible, 8.89 cpu s
+type 7: 0 of 1191016 feasible, 8.57 cpu s
+type 8: 0 of 601126 feasible, 4.36 cpu s
+type 9: 0 of 11236 feasible, 19.27 cpu s
+type 10: 0 of 5671 feasible, 9.41 cpu s
+type 11: 0 of 5671 feasible, 9.79 cpu s
+type 12: 0 of 11236 feasible, 18.92 cpu s
+type 13: 0 of 11236 feasible, 18.99 cpu s
+All field assertions passed.

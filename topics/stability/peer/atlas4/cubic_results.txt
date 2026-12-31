@@ -1,0 +1,3 @@
+cubic_grid checked 14352 families [('alias', 8264), ('norm', 444), ('pairs', 96), ('project', 904), ('ratio', 640), ('root', 1468), ('table', 192), ('transpose', 2344)]
+cubic_triple checked 982 families [('alias', 24), ('ratio', 32), ('root', 8), ('transpose', 918)]
+verified 15334 records [('alias', 8288), ('norm', 444), ('pairs', 96), ('project', 904), ('ratio', 672), ('root', 1476), ('table', 192), ('transpose', 3262)]

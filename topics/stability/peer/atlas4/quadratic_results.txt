@@ -1,0 +1,6 @@
+bounded mass max degree 1000900360084012601260085004000140003 distinct exponent vectors 119
+degree two max degree 2 distinct exponent vectors 119
+Targets 18 formal masses [2, 2, 3, 4, 4, 8, 8, 12, 12, 16, 16, 20, 20, 24, 24, 28, 28, 140]
+Support size of N 14 mass 20
+Jacobian minor rank 5 relation M_ab + M_bd - M_cd = 0
+Both upper circuits and all assertions passed.

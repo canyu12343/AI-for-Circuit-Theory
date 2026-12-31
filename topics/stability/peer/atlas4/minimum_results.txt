@@ -1,0 +1,7 @@
+Four-gate patterns without common earlier gate [('binomial times trinomial plus a term', 7), ('grid minus one', 2), ('three binomials plus a term', 2)]
+Odd-span grid levels {(0, 2, 1, 1): (2, 3, 2, 1), (2, 2, 1, 1): (1, 2, 3, 2), (-2, 0, -1, 1): (1, 3, 3, 1)}
+Quadratic mod 19 has no roots, discriminant 3
+Equal-span grid levels [(0, 0, -1, -1), (0, 0, -1, 1), (0, 0, 1, -1), (0, 0, 1, 1)]
+Supplementary signed-order checks through exponent 128 840
+Supplementary sparse divisibility checks 1241
+All minimum assertions passed.

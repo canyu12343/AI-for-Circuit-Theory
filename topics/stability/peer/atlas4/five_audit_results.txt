@@ -1,0 +1,3 @@
+Independent arithmetic checks 100
+Formula checks against the mask table 39
+Positive tests and all assertions passed.

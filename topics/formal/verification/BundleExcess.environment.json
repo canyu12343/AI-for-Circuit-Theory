@@ -1,0 +1,49 @@
+{
+  "roots": [
+    "BundleExcess"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 36,
+  "declarations": 1078,
+  "kinds": {
+    "theorem": 605,
+    "def": 342,
+    "ctor": 61,
+    "rec": 35,
+    "inductive": 35
+  },
+  "graph": {
+    "axioms": [
+      "Quot.sound",
+      "propext",
+      "Classical.choice"
+    ],
+    "closureSize": 5737,
+    "partial": [],
+    "projectRedirects": [
+      "Excess.Node.ctorIdx",
+      "Excess.Construction.Tile.ctorIdx"
+    ],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [
+      "Excess.Construction.Tile.ctorIdx._impl",
+      "Excess.Node.ctorIdx._impl",
+      "Excess.Palette.Flow.ctorIdx._impl",
+      "Excess.Palette.Dest.ctorIdx._impl"
+    ],
+    "redirect": [
+      "Excess.Construction.Tile.ctorIdx",
+      "Excess.Node.ctorIdx",
+      "Excess.Palette.Dest.ctorIdx",
+      "Excess.Palette.Flow.ctorIdx"
+    ],
+    "partialFlag": [
+      "Excess.Short.total._unsafe_rec",
+      "_private.ExSlide.0.Excess.Short.lower._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

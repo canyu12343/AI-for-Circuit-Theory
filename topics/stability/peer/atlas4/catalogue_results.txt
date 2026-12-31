@@ -1,0 +1,13 @@
+example 1 k 11 inputs and target [1, 768614336404560556, 4111, 4107, 562193955041643] singles 489 pairs 112485
+example 1 k 12 inputs and target [1, 768614336404556460, 8207, 8203, 9001151604744555] singles 489 pairs 112485
+example 2 k 11 inputs and target [1, 768614336404560556, 4103, 4107, 562193955041643] singles 489 pairs 112607
+example 2 k 12 inputs and target [1, 768614336404556460, 8199, 8203, 9001151604744555] singles 489 pairs 112607
+example 3 k 11 inputs and target [1, 8193, 30724, 22532, 6386779376560129] singles 489 pairs 112851
+example 3 k 12 inputs and target [1, 16385, 61444, 45060, 102181944090906625] singles 489 pairs 112851
+example 3 k 17 inputs and target [1, 524289, 1966084, 1441796, 213920157664889473] singles 489 pairs 112851
+exception 1 catalogue_grid record 14899 diagram 10211
+exception 2 catalogue_grid record 14907 diagram 10211
+exception 3 catalogue_grid record 14919 diagram 10211
+catalogue_grid 22143 [('alias', 12189), ('exception 1', 1), ('exception 2', 1), ('exception 3', 1), ('identity', 208), ('norm', 714), ('pairs', 220), ('project', 1008), ('ratio', 1460), ('root', 2295), ('table', 192), ('transpose', 3854)]
+catalogue_triple 1133 [('alias', 24), ('ratio', 32), ('root', 8), ('transpose', 1069)]
+All other families have been discharged.

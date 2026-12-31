@@ -56,3 +56,7 @@ python -B -X utf8 tools/replay.py --src topics/formal/shannon BundleShannon
 | 合并入口 | 输入清单 | 逻辑依赖 |
 |---|---|---|
 | BundleShannon | [输入](verification/BundleShannon.sources.json) | [结果](verification/BundleShannon.environment.json) |
+| BundleWidth | [输入](verification/BundleWidth.sources.json) | [结果](verification/BundleWidth.environment.json) |
+| BundlePipeline | [输入](verification/BundlePipeline.sources.json) | [结果](verification/BundlePipeline.environment.json) |
+| BundleExcess | [输入](verification/BundleExcess.sources.json) | [结果](verification/BundleExcess.environment.json) |
+| BundleSeven | [输入](verification/BundleSeven.sources.json) | [结果](verification/BundleSeven.environment.json) |

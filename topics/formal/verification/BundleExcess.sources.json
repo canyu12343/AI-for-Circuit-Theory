@@ -1,0 +1,271 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "BundleExcess"
+  ],
+  "fresh": true,
+  "modules": {
+    "AgExcessCore": {
+      "sha256": "e90a07d8f468be300a6e96c7c300aea98dc6ff6fd6cbdd3bc75fab28d1752391",
+      "deps": [],
+      "key": "ca8192ac42a5e8a526d17c7b10a4026c979a04d241d7a664d74329497a72ce3b"
+    },
+    "AgExcessReview": {
+      "sha256": "f0b00919346191b665d48d6921896c3395bea6a5431b52f189e093cbb0c3fd0b",
+      "deps": [
+        "AgExcessCore"
+      ],
+      "key": "9e88e53a7fdd6bd717f142bf0cb7ad278a4cd0c220eb0102bbd9e9986733f23a"
+    },
+    "ExBase": {
+      "sha256": "f3683e76b9fffd033fc6c1c8d590f3ce909deb25027af23b33f088ee5c0da5ce",
+      "deps": [
+        "Std"
+      ],
+      "key": "0b33f1dc9ed17ca4a16e6b50a23a7bc49dfb023194426a7ba0ae758e2a8e6696"
+    },
+    "ExSchedule": {
+      "sha256": "0d7daef85e9daa8c535da0c92e1adeeed0c99b02cae09468924bf166bd69d420",
+      "deps": [
+        "ExBase"
+      ],
+      "key": "07309f2e836df0dfccde96b978acd0a06016e1105077b114440111412816c21b"
+    },
+    "ExClosure": {
+      "sha256": "73f5e01f9a3aa6f6c090359f926a5a363cb23ab510ed232c9d12a73d935ff603",
+      "deps": [
+        "ExSchedule"
+      ],
+      "key": "5a759e9b5fb79c5a41be713dd8ca4cb0098e358213bf598964244f4f31a16232"
+    },
+    "ExWire": {
+      "sha256": "34df04d56111c328782a398702198ed103cc2e98feadf975344d988b1439e4c2",
+      "deps": [
+        "ExClosure"
+      ],
+      "key": "b64a6a1af7ef5e3a4000776298287e29f945d0f36e671c8f0413b762884b8b5a"
+    },
+    "ExCircuit": {
+      "sha256": "e13c5c479edc7c131805f69ed7c4a23386f5f5a8f80b0486130959c356759419",
+      "deps": [
+        "ExWire"
+      ],
+      "key": "f000ca946b0186ff47438e880320dca2a3c817460fe6ea85029ee3c909a85f1f"
+    },
+    "ExBuild": {
+      "sha256": "645d7df360dfc08bbc9c9b4e5b1954ef6713042fe581dc2053542686790d9678",
+      "deps": [
+        "ExCircuit"
+      ],
+      "key": "19ba4ed8d743695c0f20796f911ca42c97ac380dec77422a86950e09644c28ca"
+    },
+    "ExPairs": {
+      "sha256": "45e43edce7b2ea808aea9e550baebb64c7df30333123f60099e9b5e7234a9e4c",
+      "deps": [
+        "ExBase"
+      ],
+      "key": "e9f29e4f67e2fe2025ccf0628cf90312de07d6d5604ae327e319dfb80d6798bd"
+    },
+    "ExSelect": {
+      "sha256": "07871870b2eaa51ea00906a8702463e9823497f52fdbf1fb1df42169214370c1",
+      "deps": [
+        "ExPairs"
+      ],
+      "key": "e565a7b8d62f39cb497c9eb5e0d49ea0384aeb1f57d07c043003afcf93477884"
+    },
+    "ExExtract": {
+      "sha256": "bec9eb5c47c70e62fa7243817e9ca757a928a4fe07d374c2eeec958cb3c4c57c",
+      "deps": [
+        "ExSelect"
+      ],
+      "key": "189a4989daaa8b07e88c977e691c134aaaa7401fffffe021e3c7c1bb0de0e051"
+    },
+    "ExDyadic": {
+      "sha256": "d9f13b5ad723e5b58a6ad9a580c61f7665cb0fae45d3ab5d8f67b2affc7c9d1d",
+      "deps": [
+        "ExBase"
+      ],
+      "key": "948759756a7c6dbf7d2776135a529b8636a99052c77e1eb094f3eb2935175932"
+    },
+    "ExRows": {
+      "sha256": "eb64e0df58d63c1e55fac5cddec1649fb68c25b0404be7d1edca0cf15009ae2b",
+      "deps": [
+        "ExDyadic"
+      ],
+      "key": "71308256c55cfe7cdcc5d2d121d51acde09b2859f902a491fbb1abb8251b47d2"
+    },
+    "ExArc": {
+      "sha256": "7a217298409d6756f7f0361c357ab02c053769343f07b20247d5475467614eb7",
+      "deps": [
+        "ExBase"
+      ],
+      "key": "03701efe534c39da04a89964833bf5939640909a7606c5f47f950a1ee45b1ca7"
+    },
+    "ExTable": {
+      "sha256": "3bfcb8b88ada7e8aab00b76e8d5f3f56bc5420f6f267b532ad9b235e341d6732",
+      "deps": [
+        "ExArc"
+      ],
+      "key": "80aab0e1d5bc1b8a7e2a93e6bade7a9ed01af853b25e8bba43cd6171dd347a61"
+    },
+    "ExSpan": {
+      "sha256": "2b3a36e8956ec5223a2c0e5b808e6ff39802db09fab2b0471f06b9665267613e",
+      "deps": [
+        "ExArc"
+      ],
+      "key": "73c8ae3bcfc0e97224212261a8cfd93ae37e908408f7330394416dab0912acab"
+    },
+    "ExVectors": {
+      "sha256": "f12520d1192106e1269c657a160cc886be0aaec0e52ed9c53686233502862905",
+      "deps": [
+        "ExTable",
+        "ExSpan"
+      ],
+      "key": "c7fce862af7c65a0fbb8d8b1d1ee800331bd3b8787356cfa6e71b4475699e4ef"
+    },
+    "ExSeparate": {
+      "sha256": "73ed614d94a0716395e195ddff6a50c009b5c28a1928e0118991384e7eb17324",
+      "deps": [
+        "ExExtract",
+        "ExRows",
+        "ExVectors"
+      ],
+      "key": "e6321df162b833a2bfdce6ddb0ff1e9530c09d9a10167dfb2fdb4a6ba24e9e97"
+    },
+    "ExOpt": {
+      "sha256": "0e97adce51913b871dc39c07548408a2c8591c2df2a9a254965a1a7cc571056c",
+      "deps": [
+        "ExSeparate",
+        "ExSchedule"
+      ],
+      "key": "004466684d8df6117e11bc41559067b4210a70b099317e73cca61f485161f5fa"
+    },
+    "ExPeriod": {
+      "sha256": "e13fa5496e96551e6e5fec0aaed7af12d01f13230652fcbb0e1fa9f971047e12",
+      "deps": [
+        "Std"
+      ],
+      "key": "a2189e6673b5e13db271e8319101fdf943390056f708ea8a977b5fdb3af84c0e"
+    },
+    "ExCongr": {
+      "sha256": "657fa090eedb0977ae2a17ac8082314e2ef4061dccc7611b31dd2395858af1ae",
+      "deps": [
+        "ExPeriod"
+      ],
+      "key": "dc852b4d62dca0d9b8b65c30c7645d8675b75060482399a20cdb0a0107a64283"
+    },
+    "ExClear": {
+      "sha256": "fd544ddce3c54f61698587e71537be1bc32ba25d3275ca2bef21aeb268f1d5e3",
+      "deps": [
+        "ExRows",
+        "ExCongr"
+      ],
+      "key": "90821c89b04f0e33bd0b8de5ac30468c4eed30d87ca8b1b2fa2cee860ab869ca"
+    },
+    "ExPadded": {
+      "sha256": "343096d2c8f95be961f6233c99c0afc2941a348c43fefb2438e4b124981d85b9",
+      "deps": [
+        "ExOpt",
+        "ExClear"
+      ],
+      "key": "85a6c306ca8fa1a9dfddbbd72b845f1b56c377b7a38727d180727f51f21ae06e"
+    },
+    "ExOddList": {
+      "sha256": "e4e88e2d8548d754ef0a0275b3be8db7aa3d29fdfb18210a376cbef02704bd79",
+      "deps": [
+        "ExPadded"
+      ],
+      "key": "0e5f4cb912c1c561b20263cfa005644eed725bb6b3bcfb2e58c9b5962770a961"
+    },
+    "ExGrow": {
+      "sha256": "a0b39915184bf5415f253f98c77215da3e43d0692a12f198509abdf51c36b222",
+      "deps": [
+        "ExOddList"
+      ],
+      "key": "f53967ab166d337690b72d0ab60cb31230c6fade2629bde0e13d3a6cc0f4c7b8"
+    },
+    "ExSlide": {
+      "sha256": "bc505b405bf7e7e6eda27e3e212dff2256f1c783ec20a54d5850d76dbf0d12fd",
+      "deps": [
+        "Std"
+      ],
+      "key": "67a1ccf5df365666e05e0f06ddc4aea58f74267739595e1dcb6aa8fcce3b48fb"
+    },
+    "ExCompact": {
+      "sha256": "3c19575ed81ef8d5d4769c62f45434704a1ddcb39d7fc3d74d491e1921c25d80",
+      "deps": [
+        "ExSlide"
+      ],
+      "key": "11c496745213dd034eeb02b304db095558c1afd5ff24f7dc2a07bf69fd518f82"
+    },
+    "ExPulse": {
+      "sha256": "1540a59146d7f2f49611467944c5b8cb41d6e770cce9990be5b0a6e24f0510a3",
+      "deps": [
+        "ExCompact",
+        "ExPadded"
+      ],
+      "key": "fbe91764d7ecfc8b0d3d3abe3e65deb8dbee4c5910d424cc42201716fdcebeb5"
+    },
+    "ExInteger": {
+      "sha256": "7f1d89130ea6d746a43eca982e44b66e38357b84bf492fd25a2fc8e59b1b77be",
+      "deps": [
+        "ExPulse"
+      ],
+      "key": "047b800e8b3b99d7f5dbb9ce2e294cb674e9a4c1ab1b081c3088a02a7de56a2f"
+    },
+    "ExNative": {
+      "sha256": "941a5aba51f11ae8c6c58eb6f224f6e3ba2fc2ea9cb9c895134c11ccf8cd3c27",
+      "deps": [
+        "ExInteger"
+      ],
+      "key": "a04058c419e8490b1415bcb6beb9e63250609d7a238a14851a2b22ca5926d8f8"
+    },
+    "ExPalette": {
+      "sha256": "59544bf32a8b6a09b943d6e485b0942c0c44013b9b7f47c3a4cdf322508cb849",
+      "deps": [
+        "Std"
+      ],
+      "key": "a649530039062c367b8d178ab97b331b5de5086fa71863ec8f7043c7a3035550"
+    },
+    "ExShort": {
+      "sha256": "0fe8a2b91a745bd890e0991bf8949afebea828997b442986df554ce93f667743",
+      "deps": [
+        "ExInteger"
+      ],
+      "key": "11b383a483d19cdb2c813c496d16c502a1b38a6c4da6fc250dd43250546ec330"
+    },
+    "ExTests": {
+      "sha256": "7ebcc0b8c49fd341ff9b8ff3c6ec406ec2b604361f30b9a46e213bfb93b2c6f3",
+      "deps": [
+        "ExShort"
+      ],
+      "key": "1baa75009a5ee9676b4104e77252b44c1a1b5098d93767be9f7a7b25518b5b3b"
+    },
+    "ExTiled": {
+      "sha256": "7e23e2106c8fbfc2f7660503591b64c9bfa68f720f90814bbb6b04e1b1c4f405",
+      "deps": [
+        "ExPalette",
+        "ExTests"
+      ],
+      "key": "712121e951cbda121a388dd983f40b593a7d41305de9258313e67bbeac38e56d"
+    },
+    "ExReview": {
+      "sha256": "6eb5f63242ebed608563602839b91023e1df3fc66b0505e09a8d14e18c347bb6",
+      "deps": [
+        "ExBuild",
+        "ExGrow",
+        "ExNative",
+        "ExTiled"
+      ],
+      "key": "cae90c9623140d56aa9df29df706b6f1e9e200108c1e4119131460e09c0d7cf1"
+    },
+    "BundleExcess": {
+      "sha256": "186eda89eeee61de2b53962ac3d3b7a545ac05d12ac702c172002af8766ae98b",
+      "deps": [
+        "AgExcessReview",
+        "ExReview"
+      ],
+      "key": "f9f3871c4c814e6730bc794d94447dc1cb1c34a95405c57a132d0c338f9da0bb"
+    }
+  }
+}

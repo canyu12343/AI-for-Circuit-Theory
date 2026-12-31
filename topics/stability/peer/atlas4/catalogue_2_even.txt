@@ -1,0 +1,18 @@
+
+example 2 k=12 T=9001151604744555 singles=489 pairs=112607  pair classes 924 triple classes 132235
+row 4.1
+row 4.2 60 classes
+row 4.3 60 classes
+row 4.4 60 classes
+row 4.5 2188 classes
+row 4.6 6841 classes
+row 4.7 1736 classes
+row 4.8 2188 classes
+row 4.9 3541 classes
+row 4.10 1736 classes
+row 4.11 310124 assignments
+row 4.12 915366 assignments
+row 4.13 915366 assignments
+row 4.14 310124 assignments
+59 distinct pending four-term orbits
+remaining formulas 0

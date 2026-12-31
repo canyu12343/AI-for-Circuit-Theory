@@ -1,0 +1,33 @@
+grid_all
+0.0 spaces 84077 exact-parity partitions 7137 signs 8752
+0.1 spaces 145527 exact-parity partitions 7390 signs 10300
+0.2 spaces 232860 exact-parity partitions 20577 signs 20564
+0.3 spaces 568811 exact-parity partitions 20793 signs 23532
+0.4 spaces 131138 exact-parity partitions 7645 signs 36812
+0.5 spaces 432049 exact-parity partitions 15393 signs 9960
+0.6 spaces 450750 exact-parity partitions 15450 signs 10640
+sign cases 120560, nodes 11263296, matched terminals 6440, records reached 5040/5040
+max gap 18, largest branching cache 6483, largest lattice entry 469
+triple_all
+1.0 spaces 259010 exact-parity partitions 16254 signs 2448
+1.1 spaces 154248 exact-parity partitions 12682 signs 1744
+1.2 spaces 829105 exact-parity partitions 39922 signs 992
+1.3 spaces 607224 exact-parity partitions 24476 signs 2528
+1.4 spaces 185456 exact-parity partitions 14639 signs 23392
+1.5 spaces 956695 exact-parity partitions 33359 signs 3600
+1.6 spaces 540086 exact-parity partitions 30681 signs 6464
+sign cases 41168, nodes 8034638, matched terminals 1760, records reached 1440/1440
+max gap 17, largest branching cache 15515, largest lattice entry 1006
+odd1
+2.1 spaces 403721 exact-parity partitions 703 signs 156
+sign cases 156, nodes 6304, matched terminals 0, records reached 0/0
+max gap 7, largest branching cache 36, largest lattice entry 1782
+odd34
+2.3 spaces 1710070 exact-parity partitions 2325 signs 134
+2.4 spaces 257777 exact-parity partitions 529 signs 4476
+sign cases 4610, nodes 254862, matched terminals 1484, records reached 848/848
+max gap 11, largest branching cache 2532, largest lattice entry 5299
+odd6
+2.6 spaces 732955 exact-parity partitions 850 signs 3826
+sign cases 3826, nodes 110398, matched terminals 44, records reached 32/32
+max gap 10, largest branching cache 261, largest lattice entry 1751

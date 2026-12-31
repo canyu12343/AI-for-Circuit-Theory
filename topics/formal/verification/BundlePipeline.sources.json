@@ -1,0 +1,49 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "BundlePipeline"
+  ],
+  "fresh": true,
+  "modules": {
+    "AgPipePCMM": {
+      "sha256": "b63f67080e2c6fd7bacbbf2af8da76eaf59aa813dae14b1bcd05025a3e3884e9",
+      "deps": [],
+      "key": "e4a3b2de29cfa53cd4246624eb71654676f730c5fcde36c42fed0ee154d2727c"
+    },
+    "AgPipeScalar": {
+      "sha256": "c665b1f4a7db58c722c723b361dd9c0043967e3a4bce97fcb793db7e4afcb1e0",
+      "deps": [],
+      "key": "09de1d84db462fbccc59bea60d5ec41fccbe9b2e766bd5caeacacbd9a12010da"
+    },
+    "AgPipeReview": {
+      "sha256": "8e305bc9414c7bb8cb4905b553c6bac3e4d5c2109f59d1762fc3b925eb83730f",
+      "deps": [
+        "AgPipePCMM",
+        "AgPipeScalar"
+      ],
+      "key": "8b29add128d126ae0eef740820fb36a0a7256e5ccdfa4f7ed04bf5788a187d08"
+    },
+    "AgPipeCluster": {
+      "sha256": "72b08fa253107de771b01d7367586838439efa43321a221465e8944951d4254e",
+      "deps": [
+        "AgPipeScalar"
+      ],
+      "key": "d33f8f2cc77ea2e569f19ad04cc198a6ff00598e0fcac379158f8976220c132e"
+    },
+    "AgPipeFullReview": {
+      "sha256": "3dce2e095c14ba415ec2a3965910139a37d8e86ab0f9e3395c49f3fb837055b9",
+      "deps": [
+        "AgPipeReview",
+        "AgPipeCluster"
+      ],
+      "key": "8f6cf74e016be8c981f85eff118e44d947a272f21e93851948f322bdd7dffe43"
+    },
+    "BundlePipeline": {
+      "sha256": "ddde8696506d1a5969be3257fb6a9523808e7b45cd77287f6cd8601ffc87c186",
+      "deps": [
+        "AgPipeFullReview"
+      ],
+      "key": "ec512ba113e981d0ea4db99956eaf4c92963560ad74293aa7b0569f333121780"
+    }
+  }
+}

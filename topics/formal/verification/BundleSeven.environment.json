@@ -1,0 +1,36 @@
+{
+  "roots": [
+    "BundleSeven"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 14,
+  "declarations": 665,
+  "kinds": {
+    "theorem": 445,
+    "def": 159,
+    "rec": 17,
+    "ctor": 27,
+    "inductive": 17
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "closureSize": 4205,
+    "partial": [],
+    "projectRedirects": [],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [],
+    "redirect": [],
+    "partialFlag": [
+      "Acceptance.Ref.schedule._unsafe_rec",
+      "ReverseSeven.birthTime._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "roots": [
+    "BundlePipeline"
+  ],
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 6,
+  "declarations": 343,
+  "kinds": {
+    "theorem": 234,
+    "ctor": 9,
+    "def": 86,
+    "rec": 7,
+    "inductive": 7
+  },
+  "graph": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "closureSize": 3813,
+    "partial": [],
+    "projectRedirects": [],
+    "unknown": [],
+    "unsafe": []
+  },
+  "flags": {
+    "lowlevel": [],
+    "redirect": [],
+    "partialFlag": [
+      "Pipeline.PCMM.evalStages._unsafe_rec"
+    ],
+    "shadowed": []
+  }
+}

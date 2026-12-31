@@ -1,0 +1,8 @@
+Masses [3, 17, 13, 625]
+k 11 labels and target [1, 768614336404560556, 4111, 4107, 562193955041643] singles 489 pairs 112485
+k 12 labels and target [1, 768614336404556460, 8207, 8203, 9001151604744555] singles 489 pairs 112485
+ordered useful diagrams 4 155
+useful diagrams 4 [(2, 7), (3, 13), (4, 13), (5, 5)] normalized formulas 14
+ordered useful diagrams 5 2073
+useful diagrams 5 [(2, 38), (3, 82), (4, 99), (5, 60), (6, 16)] normalized formulas 51
+All assertions passed.
