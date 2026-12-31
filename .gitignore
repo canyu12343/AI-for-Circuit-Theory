@@ -1,0 +1,22 @@
+# Rebuildable local state
+.local/
+.cache/
+.cache-*/
+.lake/
+*.olean
+*.ilean
+*.olean.*
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.dll
+*.wasm
+*.obj
+*.o
+*.tmp
+*.part
+.env
+.env.*
+.DS_Store
+Thumbs.db
